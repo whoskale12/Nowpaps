@@ -1,0 +1,148 @@
+/* ==========================================================================
+   NOWPAPS — design tokens
+   Every value here was measured off the live site on 2026-11-28:
+   the Tailwind v4 `@theme` block in /assets/app-*.css, plus computed
+   styles read from the running page at 1440x1000 and 390x844.
+   Nothing in this file is guessed. If a value changes on the live site,
+   change it here and nothing else.
+
+   Where the replica still differs from the live site, the deviation is
+   named inline with its PRD finding so it can be flipped in one place.
+   ========================================================================== */
+
+:root {
+
+  /* ---------------------------------------------------------------------
+     1. Colour palette
+     Direct transcription of the live `@theme` colour scale.
+     --------------------------------------------------------------------- */
+  --color-white:       #ffffff;
+  --color-black:       #000000;
+  --color-grey-050:    #f5f5f5;
+  --color-grey-100:    #e4e4e4;
+  --color-grey-250:    #c4c4c4;
+  --color-grey-400:    #9a9a9a;
+  --color-grey-500:    #7d7d7d;
+  --color-grey-600:    #656565;
+  --color-grey-750:    #3b3b3b;
+  --color-grey-900:    #1b1b1b;
+  --color-grey-950:    #101010;
+  --color-brown:       #854d3e;
+  --color-orange:      #ffb400;
+  --color-manor-place: #b5ff00;
+  --color-text-grey:   #d1d5db;
+
+  /* ---------------------------------------------------------------------
+     2. Colour roles
+     The semantic layer the components actually reference. Keeping the
+     roles separate from the palette is what makes a font or colour
+     swap a one-line change.
+     --------------------------------------------------------------------- */
+  --color-page:              var(--color-white);
+  --color-ink:               var(--color-black);
+  --color-ink-inverse:       var(--color-white);
+  --color-brand:             var(--color-brown);
+  --color-brand-hover:       #6f3f33;  /* the CTA fill on hover */
+
+  --color-surface:           var(--color-grey-100);  /* input fill, disabled button fill */
+  --color-surface-dark:      var(--color-grey-750);  /* input fill on the dark page */
+  --color-placeholder:       var(--color-grey-050);  /* card placeholder block */
+  --color-ink-muted:         var(--color-grey-750);  /* consent label, field text */
+  --color-ink-disabled:      var(--color-grey-400);  /* disabled GET UPDATES */
+  --color-heading-muted:     var(--color-grey-250);  /* the "Advice" heading */
+  --color-rule:              var(--color-grey-600);  /* copyright line */
+  --color-nav-hover:         var(--color-grey-400);  /* header link hover */
+  --color-dark-page:         var(--color-grey-950);  /* the old password page */
+
+  /* Footer link hover. The live site uses --color-grey-500 (#7d7d7d),
+     PRD finding #13, applied in Fase 2. */
+  --color-link-hover:        var(--color-grey-500);
+
+  /* ---------------------------------------------------------------------
+     3. Per-slide accents
+     The live site sets these inline on each hero slide, which is why the
+     same CTA button is brown on one slide and yellow on the next.
+     --overlay-color is an RGB triplet because the live gradient uses
+     rgb(var(--overlay-color) / alpha).
+     --------------------------------------------------------------------- */
+  --color-button-bg:    var(--color-brown);
+  --color-button-text:  var(--color-white);
+  --overlay-color:      228 228 228;
+
+  /* ---------------------------------------------------------------------
+     4. Typography
+     The live scale is not a Tailwind default scale: every step but 4xl
+     has line-height equal to font-size, which is what the capsize
+     utility assumes.
+     --------------------------------------------------------------------- */
+  --font-sans:      "Neue Helvetica W01", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-condensed: "Helvetica Neue LT Std Condensed", "Neue Helvetica W01", sans-serif;
+
+  --text-xs:   10px;  --text-xs-line:   10px;
+  --text-sm:   12px;  --text-sm-line:   12px;
+  --text-base: 16px;  --text-base-line: 16px;
+  --text-md:   24px;  --text-md-line:   24px;
+  --text-lg:   32px;  --text-lg-line:   32px;
+  --text-xl:   45px;  --text-xl-line:   45px;
+
+  --weight-regular: 500;   /* the live sans ships 500 and 700 only */
+  --weight-bold:    700;
+
+  /* Font metrics, read off the live `.font-sans` utility. The capsize
+     utility needs them to trim the dead space an uppercase line inherits
+     from the font's descenders and lowercase side bearings. */
+  --ascent-scale:     .954;
+  --descent-scale:    .253;
+  --cap-height-scale: .714;
+  --line-gap-scale:   0;
+  --line-height-scale: 1.207;
+
+  /* ---------------------------------------------------------------------
+     5. Spacing
+     The live site runs on a 4px unit (Tailwind's --spacing: .25rem).
+     --------------------------------------------------------------------- */
+  --space-1:    4px;
+  --space-2:    8px;
+  --space-2-5: 10px;   /* the live site's p-2.5 / gap-2.5 slot */
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-10:  40px;
+  --space-20:  80px;
+
+  --gutter:      var(--space-5);  /* page side padding, the live px-5 */
+  --grid-gap:    var(--space-2-5);
+
+  /* ---------------------------------------------------------------------
+     6. Radius
+     --------------------------------------------------------------------- */
+  --radius-pill:    9999px;  /* the header pill, rounded-full */
+  --radius-overlay: 30px;    /* the menu overlay panel */
+
+  /* The hero's inner radius. The live site uses 16px (rounded-2xl). */
+  --radius-hero:    16px;
+
+  /* The mobile menu panel. The live site sizes it from a custom property
+     that resolves to nothing, so it falls back to the viewport. */
+  --menu-inset:    10px;
+  --menu-radius:   30px;
+
+  /* ---------------------------------------------------------------------
+     7. Layout
+     --------------------------------------------------------------------- */
+  --header-height:  60px;
+  --header-padding: 20px;
+  --header-spacer:  calc(var(--header-height) + var(--header-padding));
+
+  /* ---------------------------------------------------------------------
+     8. Motion
+     Durations measured off the live site, not estimated.
+     --------------------------------------------------------------------- */
+  --ease:               cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-in-out-cubic:  cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast:      150ms;   /* link colour on hover */
+  --duration-base:      250ms;   /* slide crossfade, overlay, page transition */
+  --duration-slow:      500ms;   /* the CTA white overlay */
+  --duration-dwell:     6000ms;  /* how long a hero slide stays up */
+}

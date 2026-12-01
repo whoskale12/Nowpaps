@@ -1,0 +1,155 @@
+/* ==========================================================================
+   NOWPAPS — base layer
+   Fonts, reset, element defaults, utilities.
+   Depends on: tokens.css (must be loaded first).
+   ========================================================================== */
+
+/* ==========================================================================
+   FONT SWAP
+   The whole build assumes two families:
+
+     "Neue Helvetica W01"              the UI grotesque, weights 500 + 700
+     "Helvetica Neue LT Std Condensed"  the condensed editorial face, 500
+
+   To swap in your own fonts, either
+     (a) drop files with the same names into assets/fonts/, or
+     (b) change the two --font-* variables in tokens.css and the two
+         font-family names below.
+
+   The woff2 files are the ones the live site serves, pulled from its own
+   stylesheet on 2026-11-28. They are listed first because they are what
+   the live site renders with, and the advance widths are not identical to
+   the ttf: "CART" measures 35px in the ttf and 33.78px in the woff2,
+   which is a 1.2px difference on every label in the header.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Neue Helvetica W01";
+  src: url("../fonts/NeueHelveticaW01-Regular.woff2") format("woff2"),
+       url("../fonts/NeueHelveticaW01-Regular.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neue Helvetica W01";
+  src: url("../fonts/NeueHelveticaW01-Bold.woff2") format("woff2"),
+       url("../fonts/NeueHelveticaW01-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Helvetica Neue LT Std Condensed";
+  src: url("../fonts/HelveticaNeueLTStd-Condensed.woff2") format("woff2"),
+       url("../fonts/HelveticaNeueLTStd-Condensed.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html,
+body { margin: 0; padding: 0; }
+
+/* The browser's own heading and paragraph margins push the layout about
+   twenty pixels out of place. The live site resets them through Tailwind
+   Preflight, so the replica resets them here. */
+h1, h2, h3, h4, h5, h6, p, ul, ol, figure { margin: 0; }
+
+ul, ol { padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  line-height: 1;
+  color: var(--color-ink);
+  background: var(--color-page);
+  -webkit-font-smoothing: antialiased;
+  /* The live site lays its type out with fractional advances instead of
+     rounding every glyph to a whole pixel. It is the reason its "CART"
+     measures 33.78px where the default rendering gives 35px, and it
+     carries through every label in the build. */
+  text-rendering: geometricprecision;
+}
+
+img { display: block; max-width: 100%; }
+
+[hidden] { display: none !important; }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 3px;
+}
+
+
+/* ==========================================================================
+   Utilities
+   ========================================================================== */
+
+/* Removes an element from the visual flow while keeping it available to
+   screen readers. Used by the hero's previous and next controls. */
+.u-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------------------------------------------------
+   capsize
+   The live site puts this on nearly every uppercase label. It trims the
+   dead space an uppercase line inherits from the font's descenders and
+   lowercase side bearings, so a heading sits on the same baseline as the
+   live site instead of roughly 2px low.
+
+   The two table pseudo-elements shrink the line box without touching the
+   glyphs, which is why the trim is expressed in em and not in pixels.
+
+   The offset is written here in one place rather than per type step,
+   because the live formula divides the font size back out again: what is
+   left is a ratio, and a ratio scales with whatever size the label is.
+   At 45px that trims 12.9px off the line box, which is the 48.1px the
+   live "Advice" heading measures.
+   -------------------------------------------------------------------------- */
+.capsize {
+  --line-height-offset: calc((var(--line-height-scale) - 1) / 2);
+}
+
+.capsize::before {
+  content: "";
+  margin-bottom: calc(((var(--ascent-scale) - var(--cap-height-scale) + var(--line-gap-scale) / 2) - var(--line-height-offset)) * -1em);
+  display: table;
+}
+
+.capsize::after {
+  content: "";
+  margin-top: calc(((var(--descent-scale) + var(--line-gap-scale) / 2) - var(--line-height-offset)) * -1em);
+  display: table;
+}

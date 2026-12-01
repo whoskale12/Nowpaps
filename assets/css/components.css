@@ -1,0 +1,353 @@
+/* ==========================================================================
+   NOWPAPS — component layer
+   The reusable pieces: the call to action, the form controls, the grid
+   cards, the view toggle, and the tap target helpers.
+   Depends on: tokens.css, base.css.
+   ========================================================================== */
+
+/* ==========================================================================
+   Call to action
+   The hero's right-hand button. On the live site the fill and the text
+   colour come from the active slide, so the same button is brown on the
+   range slide and yellow on the Beijing slide. The script copies the
+   active slide's three custom properties onto the hero, and the button
+   reads them from there.
+   ========================================================================== */
+
+.cta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 41.4px;
+  padding: 15px;
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-base-line);
+  transition: background-color var(--duration-slow) var(--ease);
+}
+
+/* The white wash that lifts the button on hover. */
+.cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: rgba(255, 255, 255, 0.5);
+  opacity: 0;
+  transition: opacity var(--duration-slow) var(--ease);
+}
+
+.cta:hover::before,
+.cta:focus-visible::before { opacity: 1; }
+
+.cta span {
+  white-space: nowrap;
+}
+
+
+/* ==========================================================================
+   Mailing list form
+   Shared by the footer and the web shop page. The live site styles the
+   consent box as a small square that turns black under the pointer and
+   carries a drawn tick, rather than the browser default.
+   ========================================================================== */
+
+.footer__mail {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__mail h2 { margin-bottom: var(--space-5); }
+
+.footer__field {
+  width: 100%;
+  height: 41.5px;
+  padding: 0 15px;
+  background: var(--color-surface);
+  border: 0;
+  color: var(--color-ink-muted);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  transition: background-color 400ms ease-in-out, color 400ms ease-in-out;
+}
+
+.footer__field::placeholder {
+  color: var(--color-ink-muted);
+  opacity: 1;
+}
+
+.footer__field:hover,
+.footer__field:focus,
+.footer__field:active {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.footer__consent {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: var(--space-5);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-sm-line);
+  color: var(--color-ink-muted);
+}
+
+.footer__consent input {
+  position: relative;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 0;
+  border-radius: 0;
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: background-color 400ms ease-in-out;
+}
+
+.footer__consent input:hover,
+.footer__consent input:focus,
+.footer__consent input:active,
+.footer__consent input:checked { background: var(--color-black); }
+
+/* The tick the live site draws inside the box. It appears when the box is
+   ticked and while the pointer is on it, which is how the live one
+   signals that the box is a box and not a gap. */
+.footer__tick {
+  position: absolute;
+  margin: 4px;
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+  color: var(--color-black);
+  display: none;
+}
+
+.footer__consent input:checked ~ .footer__tick { display: block; }
+
+.footer__consent:hover .footer__tick { display: block; color: var(--color-white); }
+
+.footer__consent input:checked ~ .footer__tick { color: var(--color-white); }
+
+.footer__consent-label {
+  display: block;
+  cursor: pointer;
+}
+
+.footer__submit {
+  align-self: flex-start;
+  margin-top: var(--space-5);
+  padding: 15px;
+  border: 0;
+  background: var(--color-surface);
+  color: var(--color-ink-disabled);
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-base-line);
+  cursor: not-allowed;
+  transition: background-color var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease);
+}
+
+.footer__submit:not(:disabled) {
+  cursor: pointer;
+  color: var(--color-white);
+  background: var(--color-brand);
+}
+
+.footer__submit:not(:disabled):hover { background: var(--color-brand-hover); }
+
+.footer__status {
+  margin: 8px 0 0;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+  min-height: 14px;
+}
+
+.footer__status[data-state="error"] { color: #a8322a; }
+
+.footer__status[data-state="ok"] { color: #2f6b45; }
+
+
+/* ==========================================================================
+   Grid cards
+   The advice grid's card: an image with the name laid over it, inset 20px
+   from the left and 20px from the bottom of the card.
+   ========================================================================== */
+
+.advice-card {
+  position: relative;
+  display: block;
+}
+
+.advice-card__name {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font-size: var(--text-md);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-md-line);
+  color: var(--color-white);
+  pointer-events: none;
+}
+
+
+/* ==========================================================================
+   View toggle
+   The GRID / LIST switch on the advice page. The live site renders it as a
+   white button, 93.5 x 41.4px, with the active option in black and the
+   inactive one muted, pinned to the bottom of the viewport.
+   ========================================================================== */
+
+.view-toggle {
+  position: sticky;
+  bottom: 0;
+  z-index: 48;
+  display: flex;
+  justify-content: center;
+  gap: var(--space-2-5);
+  width: 100%;
+  margin: 0;
+  padding: var(--space-2-5) 0 var(--space-5);
+  pointer-events: none;
+}
+
+.view-toggle__inner {
+  pointer-events: auto;
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 15px;
+  background: var(--color-white);
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  color: var(--color-ink-disabled);
+}
+
+/* The white wash the live site puts under every button. */
+.view-toggle__inner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--color-grey-100);
+  opacity: 0;
+  transition: opacity var(--duration-slow) var(--ease);
+}
+
+.view-toggle__inner:hover::before { opacity: 1; }
+
+/* The live site gives each label 4px of padding and takes it back with a
+   4px negative margin, so the button is 11.4px tall and the pill around
+   them measures 41.4px. */
+.view-toggle button {
+  padding: var(--space-1) 0;
+  margin: calc(-1 * var(--space-1)) 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  white-space: nowrap;
+  font: inherit;
+  font-size: var(--text-base);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-base-line);
+}
+
+.view-toggle button[aria-pressed="true"] {
+  color: var(--color-black);
+  pointer-events: none;
+}
+
+.view-toggle button[aria-pressed="false"] { color: var(--color-ink-disabled); }
+
+
+/* ==========================================================================
+   Load more
+   ========================================================================== */
+
+.load-more {
+  display: block;
+  width: 100%;
+  margin: var(--space-10) auto var(--space-10);
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  text-align: center;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-bold);
+  text-transform: uppercase;
+  line-height: var(--text-sm-line);
+}
+
+.load-more:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+
+/* ==========================================================================
+   Tap targets
+   The source site sets dense link lists on a 21.4px pitch. The hit area
+   is grown with a pseudo-element so the visual rhythm does not change
+   and neighbouring targets do not overlap.
+   ========================================================================== */
+
+.footer__list a,
+.menu-overlay__links a,
+.footer__consent-label,
+.view-toggle button {
+  position: relative;
+}
+
+.footer__list a::after,
+.menu-overlay__links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -6px;
+  bottom: -6px;
+}
+
+.footer__consent input { position: relative; }
+
+/* The box is 24px square, so the hit area is grown to reach the 44px
+   minimum without growing the box itself or reaching over the label. */
+.footer__consent input::after {
+  content: "";
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: -10px;
+  bottom: -10px;
+}
+
+@media (width <= 767px) {
+  .cta,
+  .footer__submit { min-height: 44px; }
+  .view-toggle__inner { min-height: 44px; }
+}

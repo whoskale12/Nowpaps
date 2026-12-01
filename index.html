@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOWPAPS</title>
+  <meta name="description" content="NOWPAPS, the skate brand storefront: the shop, the stores, the advice and the cart">
+  <link rel="icon" href="assets/images/logo/3dnp-icon.gif" type="image/gif">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="pill">
+      <a class="pill__logo" href="index.html"><img src="assets/images/logo/logo-nowpaps-wordmark.svg" alt="NOWPAPS"></a>
+      <nav class="pill__nav" aria-label="Main">
+        <a href="shop.html"><span class="capsize">Web Shop</span></a>
+        <a href="shops.html"><span class="capsize">Shops</span></a>
+        <a href="advice.html"><span class="capsize">Advice</span></a>
+        <a href="cart.html"><span class="capsize"><span class="pill__nav__inner"><span>Cart</span><span class="pill__count" data-cart-count hidden>0</span></span></span></a>
+      </nav>
+      <button class="pill__menu" type="button" data-menu-open aria-haspopup="dialog" aria-controls="menu-overlay" aria-label="Open menu">
+        <span class="capsize" aria-hidden="true">Menu</span>
+        <span class="capsize" aria-hidden="true">Close</span>
+        <span class="capsize pill__menu__live" aria-hidden="true">
+          <span class="pill__menu__word" data-menu-word="menu">Menu</span>
+          <span class="pill__menu__word" data-menu-word="close">Close</span>
+        </span>
+      </button>
+    </div>
+  </header>
+  <main>
+    <section class="hero" data-hero>
+      <div class="hero__media">
+        <div class="hero__overlay" aria-hidden="true"></div>
+        <div class="ticker" data-ticker-group role="group" aria-label="Homepage hero controls">
+          <ul class="ticker__list" data-ticker></ul>
+        </div>
+        <div class="hero__cta-slot">
+          <a class="cta" data-cta href="https://www.instagram.com/nowpaps.store/"><span class="capsize" data-cta-label>VIEW SHOP</span></a>
+        </div>
+        <div class="hero__bar">
+          <button class="u-visually-hidden" type="button" data-carousel="prev">Previous homepage feature</button>
+          <button class="u-visually-hidden" type="button" data-carousel="next">Next homepage feature</button>
+          <div class="hero__title-wrap">
+            <h1 class="hero__title" data-title>
+              <span data-title-prev aria-hidden="true"></span>
+              <span data-title-current></span>
+              <span data-title-next aria-hidden="true"></span>
+            </h1>
+          </div>
+          <a class="cta" data-cta-mobile href="https://www.instagram.com/nowpaps.store/"><span class="capsize" data-cta-label-mobile>VIEW SHOP</span></a>
+        </div>
+      <div class="hero__slide" data-active="true" data-title="BEIJING SHOP" data-cta="VIEW SHOP" data-link="https://www.instagram.com/nowpaps.store/" style="--color-button-bg:#FEEE5A;--color-button-text:#000000;--overlay-color:0 0 0">
+        <img class="hero__desk" src="assets/images/hero/hero-nowpaps-beijing-desktop.jpg" alt="BEIJING SHOP">
+        <img class="hero__mob" src="assets/images/hero/hero-nowpaps-beijing-mobile.jpg" alt="">
+      </div>
+      <div class="hero__slide" data-active="false" data-title="HOLIDAY 2026 RANGE" data-cta="VIEW RANGE" data-link="https://www.instagram.com/nowpaps.studios/" data-fit="contain" style="--color-button-bg:#854D3E;--color-button-text:#FFFFFF;--overlay-color:228 228 228;--stage-color:#EBE5DF">
+        <img class="hero__desk" src="assets/images/hero/hero-nowpaps-range-desktop.jpg" alt="Two models in black Nowpaps jackets and caps">
+        <img class="hero__mob" src="assets/images/hero/hero-nowpaps-range-mobile.jpg" alt="">
+      </div>
+      <div class="hero__slide" data-active="false" data-title="HOLIDAY 2026 LOOKBOOK" data-cta="VIEW LOOKBOOK" data-link="https://www.instagram.com/nowpaps.studios/" data-fit="contain" style="--color-button-bg:#854D3E;--color-button-text:#FFFFFF;--overlay-color:228 228 228;--stage-color:#EBE5DF">
+        <img class="hero__desk" src="assets/images/hero/hero-nowpaps-lookbook-desktop.jpg" alt="Three models in plaid Nowpaps outfits">
+        <img class="hero__mob" src="assets/images/hero/hero-nowpaps-lookbook-mobile.jpg" alt="">
+      </div>
+      <div class="hero__slide" data-active="false" data-title="NOWPAPS BAPE" data-cta="VIEW" data-link="https://www.instagram.com/nowpaps.studios/" style="--color-button-bg:#FFFF66;--color-button-text:#000000;--overlay-color:0 0 0">
+        <img class="hero__desk" src="assets/images/hero/hero-nowpaps-bape-desktop.jpg" alt="NOWPAPS BAPE">
+        <img class="hero__mob" src="assets/images/hero/hero-nowpaps-bape-mobile.jpg" alt="">
+      </div>
+      <div class="hero__slide" data-active="false" data-title="LONDON SHOP" data-cta="VIEW SHOP" data-link="https://www.instagram.com/nowpaps.store/" style="--color-button-bg:#1517F9;--color-button-text:#FFFFFF;--overlay-color:228 228 228">
+        <img class="hero__desk" src="assets/images/hero/hero-nowpaps-london-desktop.jpg" alt="LONDON SHOP">
+        <img class="hero__mob" src="assets/images/hero/hero-nowpaps-london-mobile.jpg" alt="">
+      </div>
+      </div>
+    </section>
+
+  <div class="menu-overlay" id="menu-overlay" data-menu data-open="false" aria-hidden="true" role="dialog" aria-label="Menu">
+    <div class="menu-overlay__panel">
+      <div class="menu-overlay__scroll">
+        <button class="menu-overlay__close" type="button" data-menu-close><span class="capsize">Close</span></button>
+        <nav class="menu-overlay__categories" aria-label="Shop categories">
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">All</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">New</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Jackets</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Knitwear</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Shirting</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Tops</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Bottoms</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Shorts</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Tracksuits</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Hoods</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Sweatshirts</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Longsleeves</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">T-Shirts</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Hats</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Underwear</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Footwear</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Bags</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Accessories</span></a>
+          <a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Hardware</span></a>
+        </nav>
+      </div>
+      <div class="menu-overlay__foot">
+        <nav class="menu-overlay__links" aria-label="Menu">
+          <a href="shops.html"><span class="capsize">Shops</span></a>
+          <a href="advice.html"><span class="capsize">Advice</span></a>
+          <a href="https://manorplace.com"><span class="capsize">Manor Place</span></a>
+          <a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Boring Stuff</span></a>
+        </nav>
+        <a class="menu-overlay__cart" href="cart.html"><span class="capsize">Cart</span><span class="pill__count" data-cart-count hidden>0</span></a>
+      </div>
+      <div class="menu-overlay__cards">
+        <a class="menu-overlay__card" href="https://www.instagram.com/nowpaps.studios/">
+          <div class="menu-overlay__card-body">
+            <p class="menu-overlay__card-title">Nowpaps Holiday <span>Range</span></p>
+            <p class="menu-overlay__card-view">View</p>
+          </div>
+          <div class="menu-overlay__card-thumb" style="background:#3b3b3b url(assets/images/hero/hero-nowpaps-range-desktop.jpg) center / cover no-repeat" aria-hidden="true"></div>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="mailing-list">
+    <div class="footer__grid">
+      <div class="footer__col"><h2 class="capsize">Do Watch That</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.store/" rel="noreferrer" target="_blank"><span class="capsize">Instagram</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/" rel="noreferrer" target="_blank"><span class="capsize">TikTok</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Boring Stuff</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Delivery Information</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Returns Information</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Terms &amp; Conditions</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Terms of Use</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Privacy Policy</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Modern Slavery Statement</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Cookie Preferences</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Web shops</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Australia Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Canada Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Europe Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Japan Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Korea Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">USA Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">WeChat Mini Program</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">World Shop</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Manor Place</h2><ul class="footer__list"><li><a href="https://manorplace.com"><span class="capsize">Visit Site</span></a></li><li><a href="https://manorplace.com/whats-on?category=skate"><span class="capsize">Book Skatepark</span></a></li><li><a href="https://manorplace.com/whats-on?category=football"><span class="capsize">Book Football</span></a></li><li><a href="https://manorplace.com/whats-on"><span class="capsize">Events</span></a></li></ul></div>
+      <div class="footer__col footer__mail">
+        <h2 class="capsize">Mailing List</h2>
+        <form data-mail-form novalidate>
+          <input class="footer__field" type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email address" required>
+          <div class="footer__consent">
+            <input type="checkbox" name="consent" id="mailing-list-consent" required>
+            <svg class="footer__tick" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <label class="footer__consent-label capsize" for="mailing-list-consent">Agree to our privacy policy</label>
+          </div>
+          <button class="footer__submit" type="submit" disabled><span class="capsize">Get updates</span></button>
+          <p class="footer__status" data-status role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      <div class="footer__col footer__logo"><img src="assets/images/logo/3dnp.gif" alt="NOWPAPS" width="316" height="233"></div>
+    </div>
+    <p class="footer__copy capsize">&copy; Nowpaps Limited 2026</p>
+  </footer>
+
+  <script src="assets/js/carousel.js"></script>
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>
