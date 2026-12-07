@@ -189,3 +189,4 @@ one article. Nowpaps has no equivalent pages, so they all point at the store or 
 the old identifier is kept as a query parameter so the card still says which item it was.
 
 
+# Nowpaps
