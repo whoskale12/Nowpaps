@@ -1,0 +1,327 @@
+/* ==========================================================================
+   NOWPAPS Product Detail — Palace reference typography and placement
+   ========================================================================== */
+
+.product-detail {
+  padding: var(--space-2-5) var(--gutter) var(--space-8);
+  font-family: var(--font-sans);
+}
+.product-detail__back {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  color: var(--color-grey-400);
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.product-detail__back:hover { color: var(--color-black); }
+
+.product-detail__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 57%) minmax(360px, 43%);
+  gap: 0;
+  align-items: start;
+  min-height: 720px;
+}
+.product-detail__gallery {
+  margin: 0;
+  background: #E8E8E8;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+.product-detail__gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.product-detail__info {
+  min-width: 0;
+  max-width: 480px;
+  padding: 64px 40px 80px 72px;
+}
+
+/* The live site's product title: Neue Helvetica W01, 24/24, bold. */
+.product-detail__info h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.product-detail__price {
+  margin: 36px 0 0;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-black);
+}
+
+/* Screen-reader-only size legend; live page has no visible legend. */
+.product-detail__sizes {
+  border: 0;
+  margin: 36px 0 0;
+  padding: 0;
+}
+.product-detail__sizes legend {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.product-detail__size-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.product-detail__size {
+  min-height: 41px;
+  padding: 15px;
+  border: 0;
+  background: var(--color-grey-100);
+  color: var(--color-grey-500);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  text-transform: none;
+  cursor: pointer;
+  transition: background var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease);
+}
+.product-detail__size:hover,
+.product-detail__size:focus-visible { color: var(--color-black); }
+.product-detail__size[aria-pressed="true"] {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+.product-detail__add {
+  min-width: 115px;
+  min-height: 41px;
+  margin: 20px 0 24px;
+  padding: 15px;
+  border: 0;
+  background: var(--color-black);
+  color: var(--color-white);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  text-transform: none;
+  cursor: pointer;
+}
+.product-detail__add:hover,
+.product-detail__add:focus-visible { background: var(--color-grey-750); }
+.product-detail__status {
+  min-height: 1.2em;
+  margin: 0;
+  color: var(--color-grey-400);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+/* Product copy and model line: live site 16px bold, 16px line-height. */
+.product-detail__description {
+  margin: 20px 0 0;
+  font-weight: 700;
+}
+.product-detail__description p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.product-detail__model {
+  margin: 16px 0 24px !important;
+  color: var(--color-black);
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Technical Details / Size Chart controls: live site 16/16 bold, grey. */
+.product-detail__accordions {
+  margin-top: 16px;
+  border: 0;
+}
+.product-detail__accordion {
+  border: 0;
+  margin-bottom: 6px;
+}
+.product-detail__accordion h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+}
+.product-detail__accordion-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--color-grey-400);
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+.product-detail__accordion-button:hover,
+.product-detail__accordion-button:focus-visible { color: var(--color-black); }
+.product-detail__accordion-button span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Product modals — Palace centered frosted-glass popup
+   ========================================================================== */
+.product-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgb(0 0 0 / 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--duration-fast) var(--ease), visibility var(--duration-fast) var(--ease);
+}
+.product-modal[data-modal="true"] {
+  opacity: 1;
+  visibility: visible;
+}
+.product-modal__panel {
+  position: relative;
+  width: fit-content;
+  min-width: min(480px, 100%);
+  max-width: min(672px, 100%);
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  padding: 24px;
+  background: rgb(255 255 255 / 0.1);
+  backdrop-filter: blur(50px);
+  -webkit-backdrop-filter: blur(50px);
+  border-radius: 30px;
+  color: var(--color-white);
+  font-family: var(--font-sans);
+}
+.product-modal__close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 15px;
+  border: 0;
+  background: var(--color-white);
+  color: var(--color-grey-400);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+  text-transform: none;
+  cursor: pointer;
+}
+.product-modal__close:hover,
+.product-modal__close:focus-visible { color: var(--color-black); }
+.product-modal__content { padding-right: 110px; }
+.product-modal__content h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.product-modal__content h3 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.product-modal .product-detail__specs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.product-modal .product-detail__specs li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.product-modal .product-detail__specs li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--color-white);
+}
+.product-modal .product-detail__specs li + li { margin-top: 8px; }
+.product-modal .product-detail__materials {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-white);
+}
+.product-modal .product-detail__table-wrap { overflow-x: auto; }
+.product-modal .product-detail__table {
+  min-width: 420px;
+  border-collapse: collapse;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 700;
+}
+.product-modal .product-detail__table th,
+.product-modal .product-detail__table td {
+  padding: 6px 0;
+  color: var(--color-white);
+  border: 0;
+  text-align: left;
+}
+.product-modal .product-detail__table th {
+  text-align: right;
+  padding-right: 16px;
+}
+.product-modal .product-detail__chart-note {
+  margin-top: 16px;
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 700;
+  color: rgb(255 255 255 / 0.8);
+}
+
+@media (width >= 768px) and (width < 1024px) {
+  .product-detail__layout {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 1fr);
+    gap: 0;
+  }
+  .product-detail__info { padding: 48px 32px 60px 48px; }
+}
+@media (width <= 767px) {
+  .product-detail { padding: var(--space-2) var(--space-2-5) var(--space-6); }
+  .product-detail__layout { grid-template-columns: 1fr; gap: 0; min-height: auto; }
+  .product-detail__gallery { aspect-ratio: 1 / 1; }
+  .product-detail__info { padding: var(--space-3) var(--space-2-5); max-width: 100%; }
+  .product-detail__info h1 { font-size: 20px; line-height: 20px; }
+  .product-detail__size { min-width: auto; padding: 12px; }
+  .product-modal { padding: 12px; }
+  .product-modal__panel { min-width: 100%; max-width: 100%; }
+  .product-modal__content { padding-right: 0; padding-top: 56px; }
+  .product-modal__close { top: 12px; right: 12px; }
+}
