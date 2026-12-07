@@ -47,8 +47,16 @@
           <ul class="cart__list" data-cart-list></ul>
           <p class="cart__total"><span>Total</span><span data-cart-total>£0</span></p>
           <p class="cart__note" data-cart-note>0 items</p>
-          <p class="cart__note">This basket is a demonstration. There is no checkout and no payment.</p>
-          <div><a class="cart__cta" href="shop.html"><span class="capsize">Continue Shopping</span></a></div>
+          
+          <form class="cart__checkout-form" data-checkout-form>
+            <h3 class="capsize" style="margin-top: 2rem; margin-bottom: 1rem;">Customer Information</h3>
+            <input class="footer__field" type="text" name="name" placeholder="Full Name" required style="margin-bottom: 0.75rem;">
+            <input class="footer__field" type="tel" name="phone" placeholder="Phone Number" required style="margin-bottom: 0.75rem;">
+            <textarea class="footer__field" name="address" placeholder="Delivery Address" required style="margin-bottom: 1rem; min-height: 80px; resize: vertical; font-family: inherit;"></textarea>
+            <button class="cart__cta cart__checkout-btn" type="submit"><span class="capsize">Order via WhatsApp</span></button>
+          </form>
+          
+          <div style="margin-top: 1rem;"><a class="cart__cta" href="shop.html" style="background: transparent; color: inherit; border: 1px solid currentColor;"><span class="capsize">Continue Shopping</span></a></div>
         </div>
       </div>
       <div class="cart__empty" data-cart-error hidden>
