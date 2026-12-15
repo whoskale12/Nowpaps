@@ -11,7 +11,7 @@ be supplied.
 | **Design canvas** | `~/Documents/palace-skateboards-replica.figcraft` (FigCraft 0.18.1) |
 | **Spec** | `PRD.md` — 30 numbered gaps, 8 phases |
 | **Stack** | plain HTML + CSS + vanilla JS. No framework, no build step, no dependencies |
-| **Status** | Phases 1 to 8 done, then the build was rebranded to NOWPAPS. Phase 0 (version control) is still open |
+| **Status** | Phases 0 to 8 done, then the build was rebranded to NOWPAPS. Version control is on: the repository is at https://github.com/whoskale12/Nowpaps, branch main, pushed |
 | **Rebrand** | The site is NOWPAPS. The geometry still comes from the reference site, which is still PALACE. `migrationplan.md` and `RULES.md` record the migration |
 
 ---
@@ -405,7 +405,7 @@ no image pipeline, so it serves one file per slot.
 
 | Phase | Scope | Status |
 |---|---|---|
-| 0 | `git init`, commit the current state | **not done**, nothing is under version control yet |
+| 0 | `git init`, commit the current state | **done**, first commit 2026-12-07. The repository is at https://github.com/whoskale12/Nowpaps and `main` is pushed |
 | 1 | Token layer: rewrite `:root` with PRD §5.1, add `.capsize`, rewrite breakpoints as `min-width`. Update every consumer of renamed greys. No layout change. | **done** |
 | 2 | Header pill (PRD §7.1): add CART, swap logo to live SVG at 88×20px, fix mobile MENU pill so it does not resize. | **done** |
 | 3 | Hero (PRD §7.2, §7.3, §7.4, §7.5, §8.1): five slides, per-slide accents, overlay gradient, 9-item lookbook list with offset table, live CTA labels, 16px radius. | **done** |

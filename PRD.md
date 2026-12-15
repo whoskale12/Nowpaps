@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Phases 1 to 8 implemented, then the build was rebranded to NOWPAPS. Phase 0 (version control) is still open |
+| **Status** | Phases 0 to 8 implemented, then the build was rebranded to NOWPAPS. Version control is on: the repository is at https://github.com/whoskale12/Nowpaps, branch main, pushed |
 | **Rebrand** | The site is NOWPAPS. The measurements in this document still come from the reference site, which is still PALACE, and the links point at the Nowpaps accounts. `migrationplan.md` records the migration |
 | **Date** | 2026-11-28, revised 2026-11-29 |
 | **Target** | `~/Documents/palace-web/` (static HTML + CSS + vanilla JS, no framework, no build step, no dependencies). The site is branded NOWPAPS; the reference it is built from is still PALACE |

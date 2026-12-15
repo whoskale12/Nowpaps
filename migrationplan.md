@@ -129,7 +129,7 @@ point at the store, which is the closest real destination, rather than at
 | Real Nowpaps photography for 160 slots | P0 | every served file is a labelled placeholder. Dropping a real photograph in is a file rename: same folder, same name, same aspect ratio |
 | The Nowpaps Edition 2026 collection | P2 | `lookbook/nowpaps-edition-2026/` is not created yet. There is no photograph for it, and R3.1 says do not fabricate one |
 | The footer mark | P2 | the footer now plays the 3D triferg GIF. PRD finding #27 stays open for a live three.js canvas, which can honour `prefers-reduced-motion` |
-| Version control | P0 | there is still no git repository. `git init` and a first commit are the next thing to do |
+| Version control | P0 | **Done**, 2026-12-07. The repository is at https://github.com/whoskale12/Nowpaps, branch `main`, everything pushed |
 
 ### Open Questions for Owner
 
