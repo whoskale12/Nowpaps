@@ -2,6 +2,7 @@
   'use strict';
 
   var CART_KEY = 'nowpaps-cart';
+  var currentProduct = null;
 
   function getCatalog() {
     return fetch('data/catalog.json', { cache: 'no-store' })
@@ -10,22 +11,29 @@
         return response.json();
       })
       .then(function (data) {
-        return (data.products || []).map(function (p) {
-          var slug = p.slug || p.id;
-          var title = (p.title !== undefined ? p.title : p.name) || '';
-          var images = Array.isArray(p.images) ? p.images : [];
+        return (data.products || []).map(function (p, index) {
+          var slug = p.slug || p.id || ('archive-item-' + String(index + 1).padStart(2, '0'));
+          var rawTitle = (p.title !== undefined ? p.title : p.name) || '';
+          var description = p.description || '';
+          var fallbackSource = rawTitle || description.split('\n')[0] || '';
+          var fallbackTitle = fallbackSource.trim().split(/\s+/).slice(0, 5).join(' ');
+          var title = fallbackTitle || 'Archive Item #' + String(index + 1).padStart(2, '0');
+          var images = Array.isArray(p.images) ? p.images.filter(Boolean) : [];
+          var numericPrice = typeof p.price === 'number' ? Math.round(p.price * 100) : null;
           return {
             slug: slug,
-            id: slug,
+            id: p.id || slug,
             name: title,
             title: title,
-            description: p.description || '',
-            priceLabel: p.price ? '£' + p.price : '',
-            price: p.price ? parseInt(p.price, 10) : null,
+            description: description,
+            priceLabel: numericPrice === null ? '' : '£' + (numericPrice / 100).toFixed(2).replace('.00', ''),
+            price: numericPrice,
             image: images[0] || '',
             images: images,
-            available: p.availability === 'available',
-            cartHref: 'product.html?slug=' + encodeURIComponent(slug)
+            available: p.availability !== 'sold_out',
+            cartHref: 'product.html?slug=' + encodeURIComponent(slug),
+            specs: p.specs || [],
+            sizes: p.sizes || []
           };
         });
       });
@@ -268,6 +276,8 @@
   function renderShopGrid() {
     var grid = document.querySelector('[data-shop-grid]');
     if (!grid) return;
+    var loadMore = document.querySelector('[data-load-more=".shop-grid"]');
+    if (loadMore) loadMore.remove();
 
     getCatalog().then(function (catalog) {
       grid.innerHTML = '';
@@ -315,7 +325,6 @@
 
   function initModals() {
     var lastFocused = null;
-    var currentProduct = null;
 
     function openModal(modal) {
       if (modal.id === 'technical-details-modal' && currentProduct) {

@@ -116,7 +116,8 @@
       add.type = 'button';
       add.className = 'product-card__add';
       add.textContent = 'Add to Cart';
-      add.dataset.cartAdd = item.href.split('/').pop();
+      var cleanId = item.href.indexOf('?id=') !== -1 ? item.href.split('?id=').pop() : item.href.split('/').pop();
+      add.dataset.cartAdd = cleanId;
       add.dataset.cartName = item.title;
       add.dataset.cartPrice = String(pence);
       add.dataset.cartImage = item.image;

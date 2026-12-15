@@ -59,10 +59,16 @@ def parse_caption(caption_text):
     meaningful_lines = [line for line in lines if not is_boilerplate(line)]
 
     if not meaningful_lines:
+        # No meaningful content — keep empty title, full text as description
         info_lines = [line for line in lines if not line.startswith('#')]
         return '', '\n'.join(info_lines)
 
     title = meaningful_lines[0]
+    # Additional heuristic: if title looks like boilerplate sentence, clear it
+    title_lower = title.lower()
+    if any(phrase in title_lower for phrase in ['purchase available', 'doors open', 'all pieces', 'visit us']):
+        return '', '\n'.join(meaningful_lines)
+    
     rest = meaningful_lines[1:]
     description = '\n'.join(rest) if rest else ''
     return title, description
