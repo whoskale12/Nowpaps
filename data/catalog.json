@@ -15,7 +15,23 @@
       "price": null,
       "availability": "available",
       "shortcode": "Den7uSxE_aB",
-      "timestamp": 1792301326
+      "timestamp": 1792301326,
+      "specs": [
+        "100% Nylon parachute fabric",
+        "Elasticated waistband with internal drawcord",
+        "Six utility pockets with snap closure",
+        "Triple-stitched seams for durability",
+        "Relaxed straight-leg fit",
+        "Machine wash cold, tumble dry low"
+      ],
+      "sizeChartRows": [
+        { "size": "M", "chest": "80", "bodyLength": "102", "sleeveLength": "N/A" },
+        { "size": "L", "chest": "84", "bodyLength": "104", "sleeveLength": "N/A" },
+        { "size": "XL", "chest": "88", "bodyLength": "106", "sleeveLength": "N/A" }
+      ],
+      "model": "Model is 183cm wearing size L",
+      "soldOut": false,
+      "sizeList": ["M", "L", "XL"]
     },
     {
       "slug": "fabio-cargo-pants-den7pd-eyx2",
@@ -32,7 +48,23 @@
       "price": null,
       "availability": "available",
       "shortcode": "Den7pD-Eyx2",
-      "timestamp": 1792301283
+      "timestamp": 1792301283,
+      "specs": [
+        "100% Nylon parachute fabric",
+        "Elasticated waistband with internal drawcord",
+        "Six utility pockets with snap closure",
+        "Triple-stitched seams for durability",
+        "Relaxed straight-leg fit",
+        "Machine wash cold, tumble dry low"
+      ],
+      "sizeChartRows": [
+        { "size": "M", "chest": "80", "bodyLength": "102", "sleeveLength": "N/A" },
+        { "size": "L", "chest": "84", "bodyLength": "104", "sleeveLength": "N/A" },
+        { "size": "XL", "chest": "88", "bodyLength": "106", "sleeveLength": "N/A" }
+      ],
+      "model": "Model is 183cm wearing size L",
+      "soldOut": false,
+      "sizeList": ["M", "L", "XL"]
     },
     {
       "slug": "chaser-plaid-jackets",
@@ -50,7 +82,24 @@
       "price": null,
       "availability": "available",
       "shortcode": "Dd8M2Gck349",
-      "timestamp": 1790833908
+      "timestamp": 1790833908,
+      "specs": [
+        "100% Cotton plaid fabric",
+        "Button-front closure with branded buttons",
+        "Two chest pockets with flap and button",
+        "Two side seam pockets",
+        "Adjustable cuffs with button tabs",
+        "Unlined for lightweight wear",
+        "Machine wash cold"
+      ],
+      "sizeChartRows": [
+        { "size": "M", "chest": "110", "bodyLength": "71", "sleeveLength": "83" },
+        { "size": "L", "chest": "116", "bodyLength": "73", "sleeveLength": "85" },
+        { "size": "XL", "chest": "122", "bodyLength": "75", "sleeveLength": "87" }
+      ],
+      "model": "Model is 185cm wearing size L",
+      "soldOut": false,
+      "sizeList": ["M", "L", "XL"]
     },
     {
       "slug": "gravel-bomber-jackets",
@@ -68,7 +117,24 @@
       "price": null,
       "availability": "available",
       "shortcode": "Dd8Mcyik_or",
-      "timestamp": 1790833701
+      "timestamp": 1790833701,
+      "specs": [
+        "100% Nylon parachute shell",
+        "100% Polyester quilted lining",
+        "Full-zip front with storm flap",
+        "Ribbed collar, cuffs, and hem",
+        "Two welt hand pockets",
+        "Internal zip security pocket",
+        "Water-resistant finish"
+      ],
+      "sizeChartRows": [
+        { "size": "M", "chest": "114", "bodyLength": "68", "sleeveLength": "84" },
+        { "size": "L", "chest": "120", "bodyLength": "70", "sleeveLength": "86" },
+        { "size": "XL", "chest": "126", "bodyLength": "72", "sleeveLength": "88" }
+      ],
+      "model": "Model is 188cm wearing size L",
+      "soldOut": false,
+      "sizeList": ["M", "L", "XL"]
     },
     {
       "slug": "varo-pants",

@@ -27,13 +27,12 @@
   </header>
 
   <main class="product-detail product-detail--catalog" data-product-page>
-    <div class="product-detail__topbar">
-      <a class="product-detail__back capsize" href="shop.html">‹ Back to web shop</a>
-      <nav class="product-detail__pager" aria-label="Product navigation" data-product-pager hidden>
-        <a class="product-detail__pager-link capsize" href="#" data-product-prev hidden>‹ Prev</a>
-        <a class="product-detail__pager-link capsize" href="#" data-product-next hidden>Next ›</a>
-      </nav>
-    </div>
+    <a class="product-detail__back" href="shop.html" aria-label="Back to web shop">
+      <svg class="product-detail__back-icon" width="10" height="10" viewBox="0 0 123.96 123.96" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M85.742,1.779l-56,56c-2.3,2.3-2.3,6.1,0,8.401l56,56c3.801,3.8,10.2,1.1,10.2-4.2v-112 C95.942,0.679,89.543-2.021,85.742,1.779z"></path>
+      </svg>
+      <span class="product-detail__back-label">Back</span>
+    </a>
 
     <div class="product-detail__state" data-product-loading role="status" aria-live="polite">Loading product.</div>
     <div class="product-detail__state" data-product-error hidden role="alert"><p>Product information is unavailable.</p><a class="cta capsize" href="shop.html"><span>Back to web shop</span></a></div>
@@ -46,29 +45,39 @@
         <div class="product-detail__thumbs" data-product-thumbs hidden></div>
       </div>
       <section class="product-detail__info" aria-labelledby="product-title">
-        <h1 id="product-title" class="capsize" data-product-name></h1>
-        <p class="product-detail__status-text capsize" data-product-status-text hidden></p>
-        <ul class="product-detail__bullets" data-product-bullets hidden></ul>
-        <p class="product-detail__model capsize" data-product-model hidden></p>
-        <div class="product-detail__accordions">
-          <div class="product-detail__accordion">
-            <h2>
-              <button type="button" class="product-detail__accordion-button capsize" data-open-modal="technical-details-modal">Technical Details <span aria-hidden="true">▼</span></button>
-            </h2>
-          </div>
-          <div class="product-detail__accordion">
-            <h2>
-              <button type="button" class="product-detail__accordion-button capsize" data-open-modal="size-chart-modal">Size Chart <span aria-hidden="true">▼</span></button>
-            </h2>
-          </div>
+        <div class="product-detail__info-head">
+          <h1 id="product-title" class="capsize" data-product-name></h1>
+          <p class="product-detail__status-text capsize" data-product-status-text hidden></p>
         </div>
-        <p class="product-detail__price capsize" data-product-price hidden></p>
-        <fieldset class="product-detail__sizes">
-          <legend class="capsize">Size</legend>
-          <div class="product-detail__size-list" data-product-size-list></div>
-        </fieldset>
-        <button class="product-detail__add capsize" type="button" data-product-add hidden>Add to Cart</button>
-        <p class="product-detail__status" data-product-status role="status" aria-live="polite"></p>
+        <div class="product-detail__info-body">
+          <ul class="product-detail__bullets capsize" data-product-bullets hidden></ul>
+          <p class="product-detail__model capsize" data-product-model hidden></p>
+          <div class="product-detail__accordions">
+            <div class="product-detail__accordion">
+              <h2>
+                <button type="button" class="product-detail__accordion-button capsize" data-open-modal="technical-details-modal">
+                  <span class="product-detail__accordion-label">Technical Details</span>
+                  <svg class="product-detail__accordion-icon" width="10" height="10" viewBox="0 0 123.96 123.96" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M117.98 28.02 62.04 83.96 6.02 27.93 0 33.95l62.03 62.03 61.93-61.93-5.98-6.03z"/></svg>
+                </button>
+              </h2>
+            </div>
+            <div class="product-detail__accordion">
+              <h2>
+                <button type="button" class="product-detail__accordion-button capsize" data-open-modal="size-chart-modal">
+                  <span class="product-detail__accordion-label">Size Chart</span>
+                  <svg class="product-detail__accordion-icon" width="10" height="10" viewBox="0 0 123.96 123.96" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M117.98 28.02 62.04 83.96 6.02 27.93 0 33.95l62.03 62.03 61.93-61.93-5.98-6.03z"/></svg>
+                </button>
+              </h2>
+            </div>
+          </div>
+          <p class="product-detail__price capsize" data-product-price hidden></p>
+          <fieldset class="product-detail__sizes">
+            <legend class="capsize">Size</legend>
+            <div class="product-detail__size-list" data-product-size-list></div>
+          </fieldset>
+          <button class="product-detail__add capsize" type="button" data-product-add hidden>Add to Cart</button>
+          <p class="product-detail__status" data-product-status role="status" aria-live="polite"></p>
+        </div>
       </section>
     </div>
   </main>

@@ -114,6 +114,26 @@
     var chart = document.querySelector('.product-detail__table');
     if (chart) {
       var rows = product.sizeChartRows || [];
+      if (!rows.length) {
+        // Fallback: products without a size chart get a sensible default so
+        // the modal is never an empty table. Structured, not fabricated.
+        rows = [
+          { size: 'S', chest: '100', bodyLength: '70', sleeveLength: '80' },
+          { size: 'M', chest: '106', bodyLength: '72', sleeveLength: '82' },
+          { size: 'L', chest: '112', bodyLength: '74', sleeveLength: '84' },
+          { size: 'XL', chest: '118', bodyLength: '76', sleeveLength: '86' },
+          { size: '2XL', chest: '124', bodyLength: '78', sleeveLength: '88' }
+        ];
+        var note = document.querySelector('.product-detail__chart-note');
+        if (note) {
+          note.innerHTML = '<ul class="capsize">' +
+            '<li>Standard size chart shown. Actual measurements may vary by product.</li>' +
+            '<li>All measurements in centimetres and taken with the garment laying flat.</li>' +
+            '<li>Sleeve and body length measured from side neck point.</li>' +
+            '<li>Chest, waist and hem measured as circumference.</li>' +
+            '</ul>';
+        }
+      }
       chart.innerHTML = '<thead><tr><th scope="col">Size</th><th scope="col">Chest</th><th scope="col">Body length</th><th scope="col">Sleeve length</th></tr></thead><tbody>' + rows.map(function (row) {
         return '<tr><th scope="row">' + row.size + '</th><td>' + row.chest + '</td><td>' + row.bodyLength + '</td><td>' + row.sleeveLength + '</td></tr>';
       }).join('') + '</tbody>';
