@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product | NOWPAPS</title>
+  <meta name="description" content="NOWPAPS product details.">
+  <link rel="icon" href="assets/images/logo/3dnp-icon.gif" type="image/gif">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/product-detail.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="pill">
+      <a class="pill__logo" href="index.html"><img src="assets/images/logo/logo-nowpaps-wordmark.svg" alt="NOWPAPS"></a>
+      <nav class="pill__nav" aria-label="Main">
+        <a href="shop.html" aria-current="page"><span class="capsize">Web Shop</span></a>
+        <a href="shops.html"><span class="capsize">Shops</span></a>
+        <a href="advice.html"><span class="capsize">Advice</span></a>
+        <a href="cart.html"><span class="capsize"><span class="pill__nav__inner"><span>Cart</span><span class="pill__count" data-cart-count hidden>0</span></span></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="product-detail product-detail--catalog" data-product-page>
+    <div class="product-detail__topbar">
+      <a class="product-detail__back capsize" href="shop.html">‹ Back to web shop</a>
+      <nav class="product-detail__pager" aria-label="Product navigation" data-product-pager hidden>
+        <a class="product-detail__pager-link capsize" href="#" data-product-prev hidden>‹ Prev</a>
+        <a class="product-detail__pager-link capsize" href="#" data-product-next hidden>Next ›</a>
+      </nav>
+    </div>
+
+    <div class="product-detail__state" data-product-loading role="status" aria-live="polite">Loading product.</div>
+    <div class="product-detail__state" data-product-error hidden role="alert"><p>Product information is unavailable.</p><a class="cta capsize" href="shop.html"><span>Back to web shop</span></a></div>
+
+    <div class="product-detail__layout" data-product-content hidden>
+      <div class="product-detail__media-col">
+        <figure class="product-detail__gallery">
+          <img data-product-image src="" alt="">
+        </figure>
+        <div class="product-detail__thumbs" data-product-thumbs hidden></div>
+      </div>
+      <section class="product-detail__info" aria-labelledby="product-title">
+        <h1 id="product-title" class="capsize" data-product-name></h1>
+        <p class="product-detail__status-text capsize" data-product-status-text hidden></p>
+        <ul class="product-detail__bullets" data-product-bullets hidden></ul>
+        <p class="product-detail__model capsize" data-product-model hidden></p>
+        <div class="product-detail__accordions">
+          <div class="product-detail__accordion">
+            <h2>
+              <button type="button" class="product-detail__accordion-button capsize" data-open-modal="technical-details-modal">Technical Details <span aria-hidden="true">▼</span></button>
+            </h2>
+          </div>
+          <div class="product-detail__accordion">
+            <h2>
+              <button type="button" class="product-detail__accordion-button capsize" data-open-modal="size-chart-modal">Size Chart <span aria-hidden="true">▼</span></button>
+            </h2>
+          </div>
+        </div>
+        <p class="product-detail__price capsize" data-product-price hidden></p>
+        <fieldset class="product-detail__sizes">
+          <legend class="capsize">Size</legend>
+          <div class="product-detail__size-list" data-product-size-list></div>
+        </fieldset>
+        <button class="product-detail__add capsize" type="button" data-product-add hidden>Add to Cart</button>
+        <p class="product-detail__status" data-product-status role="status" aria-live="polite"></p>
+      </section>
+    </div>
+  </main>
+
+  <!-- Technical Details modal -->
+  <div class="product-modal" id="technical-details-modal" data-modal="false" aria-hidden="true">
+    <div class="product-modal__panel" role="dialog" aria-modal="true" aria-labelledby="technical-details-title">
+      <button type="button" class="product-modal__close capsize" data-modal-close>Close</button>
+      <div class="product-modal__content">
+        <h2 class="capsize">Technical Details</h2>
+        <h3 class="capsize" id="technical-details-title" data-technical-details-title></h3>
+        <ul class="product-detail__specs" data-technical-details-list></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Chart modal -->
+  <div class="product-modal" id="size-chart-modal" data-modal="false" aria-hidden="true">
+    <div class="product-modal__panel" role="dialog" aria-modal="true" aria-labelledby="size-chart-title">
+      <button type="button" class="product-modal__close capsize" data-modal-close>Close</button>
+      <div class="product-modal__content">
+        <h2 class="capsize">Size Chart</h2>
+        <h3 class="capsize" id="size-chart-title" data-size-chart-title></h3>
+        <div class="product-detail__table-wrap">
+          <table class="product-detail__table">
+            <thead>
+              <tr>
+                <th scope="col">Measurement</th>
+                <th scope="col">XS</th>
+                <th scope="col">S</th>
+                <th scope="col">M</th>
+                <th scope="col">L</th>
+                <th scope="col">XL</th>
+                <th scope="col">2XL</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Chest</th>
+                <td>108</td><td>114</td><td>120</td><td>126</td><td>132</td><td>138</td>
+              </tr>
+              <tr>
+                <th scope="row">Body Length</th>
+                <td>71</td><td>73</td><td>75</td><td>77</td><td>80</td><td>83</td>
+              </tr>
+              <tr>
+                <th scope="row">Sleeve Length</th>
+                <td>79</td><td>81</td><td>83</td><td>85</td><td>87</td><td>89</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="product-detail__chart-note">
+          <ul class="capsize">
+            <li>All measurements in centimetres and taken with the garment laying flat.</li>
+            <li>Sleeve and body length measured from side neck point.</li>
+            <li>Chest, waist and hem measured as circumference.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer" id="mailing-list">
+    <div class="footer__grid">
+      <div class="footer__col"><h2 class="capsize">Do Watch That</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.store/" target="_blank" rel="noreferrer"><span class="capsize">Instagram</span></a></li><li><a href="https://www.tiktok.com/@nowpaps" target="_blank" rel="noreferrer"><span class="capsize">TikTok</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Boring Stuff</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Delivery Information</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Returns Information</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Terms &amp; Conditions</span></a></li><li><a href="https://www.instagram.com/nowpaps.warehouse/"><span class="capsize">Privacy Policy</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Web Shops</h2><ul class="footer__list"><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Australia Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Canada Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Europe Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">Japan Shop</span></a></li><li><a href="https://www.instagram.com/nowpaps.store/"><span class="capsize">World Shop</span></a></li></ul></div>
+      <div class="footer__col"><h2 class="capsize">Manor Place</h2><ul class="footer__list"><li><a href="https://manorplace.com"><span class="capsize">Visit Site</span></a></li><li><a href="https://manorplace.com/whats-on?category=skate"><span class="capsize">Book Skatepark</span></a></li><li><a href="https://manorplace.com/whats-on?category=football"><span class="capsize">Book Football</span></a></li><li><a href="https://manorplace.com/whats-on"><span class="capsize">Events</span></a></li></ul></div>
+      <div class="footer__col footer__mail"><h2 class="capsize">Mailing List</h2><form data-mail-form novalidate><input class="footer__field" type="email" name="email" placeholder="Email" autocomplete="email" aria-label="Email address" required><div class="footer__consent"><input type="checkbox" name="consent" id="mailing-list-consent" required><svg class="footer__tick" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg><label class="footer__consent-label capsize" for="mailing-list-consent">Agree to our privacy policy</label></div><button class="footer__submit" type="submit" disabled><span class="capsize">Get updates</span></button><p class="footer__status" data-status role="status" aria-live="polite"></p></form></div>
+      <div class="footer__col footer__logo"><img src="assets/images/logo/3dnp.gif" alt="NOWPAPS" width="316" height="233"></div>
+    </div><p class="footer__copy capsize">&copy; Nowpaps Limited 2026</p>
+  </footer>
+
+  <script src="assets/js/menu.js"></script>
+  <script src="assets/js/forms.js"></script>
+  <script src="assets/js/cart.js"></script>
+  <script src="assets/js/product-catalog.js"></script>
+</body>
+</html>

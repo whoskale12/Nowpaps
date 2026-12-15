@@ -5,3 +5,6 @@
 *.swp
 .vscode/
 .idea/
+
+# raw Instagram scrape dumps
+_ig_dump/
