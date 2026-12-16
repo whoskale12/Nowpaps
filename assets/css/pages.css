@@ -552,28 +552,41 @@
 
 .product-card {
   position: relative;
-  display: block;
-  background: var(--color-placeholder);
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  overflow: visible;
+  background: #F6F6F6;
 }
 
 .product-card__link {
-  position: relative;
-  display: block;
+  display: flex;
+  flex-direction: column;
   color: var(--color-black);
+  text-decoration: none;
 }
 
+/* IG studio shots arrive on a white backdrop. Multiply drops that white
+   into the card ground so the photo reads as part of the card instead of
+   a pasted rectangle. */
 .product-card__media {
   position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 5;
+  padding: 12px;
   overflow: hidden;
+  background: #F6F6F6;
 }
 
 .product-card__media img {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  mix-blend-mode: multiply;
 }
 
 /* The grey wash the live site puts over the photograph under the
@@ -591,10 +604,13 @@
 .product-card:hover .product-card__media::after,
 .product-card:focus-within .product-card__media::after { opacity: 1; }
 
-/* Below md the name and the price sit under the photograph with no
-   inset, the way the live site lays them out on a phone. */
+/* The name sits in normal flow under the photograph, at every width. It
+   used to be absolutely centred over the image from md up, which is what
+   clipped the type against the photo's bottom edge. */
 .product-card__caption {
-  padding: 0;
+  position: static;
+  padding: 8px 6px 14px;
+  overflow: visible;
 }
 
 .product-card__title {
@@ -602,7 +618,9 @@
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   text-transform: uppercase;
-  line-height: var(--text-sm-line);
+  line-height: 1.3;
+  max-height: none;
+  overflow: visible;
 }
 
 .product-card__price {
@@ -610,63 +628,30 @@
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   text-transform: uppercase;
-  line-height: var(--text-sm-line);
+  line-height: 1.3;
 }
 
-/* From md up the live site puts the name and the price over the
-   photograph and only shows them under the pointer. Below md they sit
-   under the photograph instead, where they can be read without a hover. */
 @media (width >= 768px) {
-  .product-card__title { font-size: var(--text-base); line-height: var(--text-base-line); }
-
-  .product-card__caption {
-    position: absolute;
-    left: 0;
-    right: 0;
-    top: calc(50% + 8px);
-    z-index: 2;
-    padding: 0 var(--space-2-5);
-    transform: translateY(-50%);
-    opacity: 0;
-    transition: opacity var(--duration-base) var(--ease-in-out-cubic);
-  }
-
-  .product-card:hover .product-card__caption,
-  .product-card:focus-within .product-card__caption { opacity: 1; }
+  .product-card__title { font-size: var(--text-base); line-height: 1.3; }
 }
 
 .product-card__add {
-  position: absolute;
-  left: var(--space-2-5);
-  bottom: var(--space-2-5);
-  z-index: 2;
+  position: static;
+  align-self: flex-start;
+  margin: 0 0 var(--space-2-5) var(--space-2-5);
   padding: 0;
   border: 0;
   background: none;
   cursor: pointer;
-  opacity: 0;
-  transition: opacity var(--duration-base) var(--ease-in-out-cubic);
   font-size: var(--text-sm);
   font-weight: var(--weight-bold);
   text-transform: uppercase;
-  line-height: var(--text-sm-line);
+  line-height: 1.3;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.product-card:hover .product-card__add,
-.product-card:focus-within .product-card__add { opacity: 1; }
-
 .product-card__add:hover { color: var(--color-brand); }
-
-@media (width <= 767px) {
-  .product-card__add {
-    position: static;
-    opacity: 1;
-    margin-top: var(--space-1);
-    padding-left: var(--space-2-5);
-  }
-}
 
 
 /* ==========================================================================

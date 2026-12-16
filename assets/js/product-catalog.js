@@ -381,4 +381,46 @@
   renderProductPage();
   renderShopGrid();
   initModals();
-})();
+})();  // Ensure shop grid is populated from catalog (clear any old content)
+  function renderShopGrid() {
+    var grid = document.querySelector('[data-shop-grid]');
+    if (!grid) return;
+    grid.innerHTML = '';
+    getCatalog().then(function (catalog) {
+      catalog.forEach(function (product) {
+        var article = document.createElement('article');
+        article.className = 'product-card';
+        var link = document.createElement('a');
+        link.className = 'product-card__link';
+        link.href = 'product.html?slug=' + encodeURIComponent(product.slug);
+        link.setAttribute('aria-label', product.title || 'NOWPAPS item');
+        var media = document.createElement('div');
+        media.className = 'product-card__media';
+        var img = document.createElement('img');
+        img.src = product.image;
+        img.alt = product.title || 'NOWPAPS item';
+        img.loading = 'lazy';
+        media.appendChild(img);
+        var caption = document.createElement('div');
+        caption.className = 'product-card__caption';
+        if (product.title) {
+          var title = document.createElement('h3');
+          title.className = 'product-card__title capsize';
+          title.textContent = product.title;
+          caption.appendChild(title);
+        }
+        if (product.priceLabel) {
+          var price = document.createElement('p');
+          price.className = 'product-card__price capsize';
+          price.textContent = product.priceLabel;
+          caption.appendChild(price);
+        }
+        link.appendChild(media);
+        link.appendChild(caption);
+        article.appendChild(link);
+        grid.appendChild(article);
+      });
+    }).catch(function () {
+      grid.innerHTML = '<p class="product-detail__state">Catalog unavailable.</p>';
+    });
+  }
