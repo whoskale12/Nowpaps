@@ -190,3 +190,51 @@ the old identifier is kept as a query parameter so the card still says which ite
 
 
 # Nowpaps
+
+## MCP context streaming gateway
+
+This static site does not currently contain an agent/LLM runtime. `server.py` provides a separate,
+stdlib-only Python backend gateway that negotiates MCP over **Streamable HTTP** and exposes incremental
+resource content to any future agent or browser consumer via Server-Sent Events (SSE). MCP credentials
+must stay in this backend environment; do not place them in client-side JavaScript.
+
+Configure the endpoint (copy `.env.example` values into your shell/environment; Python stdlib does not
+load `.env` files automatically):
+
+```bash
+export MCP_SERVER_URL="http://127.0.0.1:9000/mcp"
+export MCP_API_KEY=""                 # optional Bearer token
+export MCP_TIMEOUT_SECONDS=15
+export HOST=127.0.0.1 PORT=8000
+python3 server.py
+```
+
+Endpoints:
+
+- `GET /api/health` — gateway configuration status.
+- `GET /api/mcp/capabilities` — initialize and list supported MCP tools, resources, and prompts.
+- `GET /api/context/stream?uri=demo%3A%2F%2Fcontext` — SSE events: `status`, one `context` event per
+  resource content item (`index`, `done`, `text`/`blob`), then `done`; failures produce `error`.
+
+Run a local end-to-end fixture in two terminals:
+
+```bash
+python3 scripts/mcp_test_server.py
+# second terminal
+MCP_SERVER_URL=http://127.0.0.1:9000/mcp python3 server.py
+```
+
+Then check `http://127.0.0.1:8000/api/mcp/capabilities` and stream with:
+
+```bash
+curl -N 'http://127.0.0.1:8000/api/context/stream?uri=demo%3A%2F%2Fcontext'
+```
+
+The fixture emits two resource content items to demonstrate incremental delivery. Run automated
+protocol/streaming checks with `python3 -m unittest discover -s tests -v`. The gateway uses threaded
+HTTP handling, request timeouts, up to three exponential-backoff attempts for transport failures,
+and JSON-RPC 2.0 request/response envelopes. A browser `EventSource` reconnects to the gateway if its
+SSE connection drops; each reconnect obtains a fresh complete resource read (MCP resource subscriptions
+are advertised by servers but ongoing MCP notifications are not proxied in this initial gateway).
+
+# Nowpaps

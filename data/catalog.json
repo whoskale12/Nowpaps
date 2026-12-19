@@ -12,7 +12,7 @@
         "assets/images/ig/fabio-cargo-pants-3.jpg",
         "assets/images/ig/fabio-cargo-pants-4.jpg"
       ],
-      "price": null,
+      "price": 10800,
       "availability": "available",
       "shortcode": "Den7uSxE_aB",
       "timestamp": 1792301326
@@ -29,7 +29,7 @@
         "assets/images/ig/fabio-cargo-pants-den7pd-eyx2-3.jpg",
         "assets/images/ig/fabio-cargo-pants-den7pd-eyx2-4.jpg"
       ],
-      "price": null,
+      "price": 21000,
       "availability": "available",
       "shortcode": "Den7pD-Eyx2",
       "timestamp": 1792301283
@@ -47,7 +47,7 @@
         "assets/images/ig/chaser-plaid-jackets-4.jpg",
         "assets/images/ig/chaser-plaid-jackets-5.jpg"
       ],
-      "price": null,
+      "price": 18700,
       "availability": "available",
       "shortcode": "Dd8M2Gck349",
       "timestamp": 1790833908
@@ -65,7 +65,7 @@
         "assets/images/ig/gravel-bomber-jackets-4.jpg",
         "assets/images/ig/gravel-bomber-jackets-5.jpg"
       ],
-      "price": null,
+      "price": 20800,
       "availability": "available",
       "shortcode": "Dd8Mcyik_or",
       "timestamp": 1790833701
@@ -83,7 +83,7 @@
         "assets/images/ig/varo-pants-4.jpg",
         "assets/images/ig/varo-pants-5.jpg"
       ],
-      "price": null,
+      "price": 23800,
       "availability": "available",
       "shortcode": "Dd8MJSakz0N",
       "timestamp": 1790833541
@@ -91,14 +91,14 @@
     {
       "slug": "dd8l1f_e93h",
       "id": "dd8l1f_e93h",
-      "title": "",
-      "name": "",
+      "title": "Cotton Joggers",
+      "name": "Cotton Joggers",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8l1f_e93h-1.jpg",
         "assets/images/ig/dd8l1f_e93h-2.jpg"
       ],
-      "price": null,
+      "price": 11300,
       "availability": "available",
       "shortcode": "Dd8L1F_E93h",
       "timestamp": 1790833375
@@ -106,14 +106,14 @@
     {
       "slug": "dd8lvate0qy",
       "id": "dd8lvate0qy",
-      "title": "",
-      "name": "",
+      "title": "NOWPAPS Top",
+      "name": "NOWPAPS Top",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8lvate0qy-1.jpg",
         "assets/images/ig/dd8lvate0qy-2.jpg"
       ],
-      "price": null,
+      "price": 5600,
       "availability": "available",
       "shortcode": "Dd8LvAtE0qy",
       "timestamp": 1790833326
@@ -121,14 +121,14 @@
     {
       "slug": "dd8lqdekwjc",
       "id": "dd8lqdekwjc",
-      "title": "",
-      "name": "",
+      "title": "Signature Cotton Loafers",
+      "name": "Signature Cotton Loafers",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8lqdekwjc-1.jpg",
         "assets/images/ig/dd8lqdekwjc-2.jpg"
       ],
-      "price": null,
+      "price": 27000,
       "availability": "available",
       "shortcode": "Dd8LqdekwJc",
       "timestamp": 1790833288
@@ -136,14 +136,14 @@
     {
       "slug": "dd8ljx2kzwl",
       "id": "dd8ljx2kzwl",
-      "title": "",
-      "name": "",
+      "title": "Essential Top",
+      "name": "Essential Top",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8ljx2kzwl-1.jpg",
         "assets/images/ig/dd8ljx2kzwl-2.jpg"
       ],
-      "price": null,
+      "price": 10800,
       "availability": "available",
       "shortcode": "Dd8Ljx2kzwl",
       "timestamp": 1790833234
@@ -151,15 +151,15 @@
     {
       "slug": "dd8lrn5kzoz",
       "id": "dd8lrn5kzoz",
-      "title": "",
-      "name": "",
+      "title": "Denim Socks",
+      "name": "Denim Socks",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8lrn5kzoz-1.jpg",
         "assets/images/ig/dd8lrn5kzoz-2.jpg",
         "assets/images/ig/dd8lrn5kzoz-3.jpg"
       ],
-      "price": null,
+      "price": 5800,
       "availability": "available",
       "shortcode": "Dd8LRN5kzOZ",
       "timestamp": 1790833082
@@ -167,15 +167,15 @@
     {
       "slug": "dd8llzhe1x6",
       "id": "dd8llzhe1x6",
-      "title": "",
-      "name": "",
+      "title": "Nylon Knit",
+      "name": "Nylon Knit",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8llzhe1x6-1.jpg",
         "assets/images/ig/dd8llzhe1x6-2.jpg",
         "assets/images/ig/dd8llzhe1x6-3.jpg"
       ],
-      "price": null,
+      "price": 12600,
       "availability": "available",
       "shortcode": "Dd8LLZHE1x6",
       "timestamp": 1790833034
@@ -183,15 +183,15 @@
     {
       "slug": "dd8lhkxe3df",
       "id": "dd8lhkxe3df",
-      "title": "",
-      "name": "",
+      "title": "Essential Technical Loafers",
+      "name": "Essential Technical Loafers",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8lhkxe3df-1.jpg",
         "assets/images/ig/dd8lhkxe3df-2.jpg",
         "assets/images/ig/dd8lhkxe3df-3.jpg"
       ],
-      "price": null,
+      "price": 17200,
       "availability": "available",
       "shortcode": "Dd8LHkxE3dF",
       "timestamp": 1790833003
@@ -199,15 +199,15 @@
     {
       "slug": "dd8k9ese6n8",
       "id": "dd8k9ese6n8",
-      "title": "",
-      "name": "",
+      "title": "Studio Jacket",
+      "name": "Studio Jacket",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8k9ese6n8-1.jpg",
         "assets/images/ig/dd8k9ese6n8-2.jpg",
         "assets/images/ig/dd8k9ese6n8-3.jpg"
       ],
-      "price": null,
+      "price": 8200,
       "availability": "available",
       "shortcode": "Dd8K9ESE6N8",
       "timestamp": 1790832917
@@ -215,15 +215,15 @@
     {
       "slug": "dd8kr1lk2f9",
       "id": "dd8kr1lk2f9",
-      "title": "",
-      "name": "",
+      "title": "Pro Hat",
+      "name": "Pro Hat",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8kr1lk2f9-1.jpg",
         "assets/images/ig/dd8kr1lk2f9-2.jpg",
         "assets/images/ig/dd8kr1lk2f9-3.jpg"
       ],
-      "price": null,
+      "price": 7400,
       "availability": "available",
       "shortcode": "Dd8Kr1Lk2F9",
       "timestamp": 1790832775
@@ -231,15 +231,15 @@
     {
       "slug": "dd8kmcwkxs7",
       "id": "dd8kmcwkxs7",
-      "title": "",
-      "name": "",
+      "title": "Premium Cotton Knit",
+      "name": "Premium Cotton Knit",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8kmcwkxs7-1.jpg",
         "assets/images/ig/dd8kmcwkxs7-2.jpg",
         "assets/images/ig/dd8kmcwkxs7-3.jpg"
       ],
-      "price": null,
+      "price": 4800,
       "availability": "available",
       "shortcode": "Dd8KmcWkxS7",
       "timestamp": 1790832731
@@ -247,15 +247,15 @@
     {
       "slug": "dd8kgrxk5ss",
       "id": "dd8kgrxk5ss",
-      "title": "",
-      "name": "",
+      "title": "Wool Longsleeve",
+      "name": "Wool Longsleeve",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8kgrxk5ss-1.jpg",
         "assets/images/ig/dd8kgrxk5ss-2.jpg",
         "assets/images/ig/dd8kgrxk5ss-3.jpg"
       ],
-      "price": null,
+      "price": 7700,
       "availability": "available",
       "shortcode": "Dd8Kgrxk5SS",
       "timestamp": 1790832684
@@ -263,15 +263,15 @@
     {
       "slug": "dd8kzt9e8me",
       "id": "dd8kzt9e8me",
-      "title": "",
-      "name": "",
+      "title": "Premium Canvas Sneakers",
+      "name": "Premium Canvas Sneakers",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dd8kzt9e8me-1.jpg",
         "assets/images/ig/dd8kzt9e8me-2.jpg",
         "assets/images/ig/dd8kzt9e8me-3.jpg"
       ],
-      "price": null,
+      "price": 31000,
       "availability": "available",
       "shortcode": "Dd8KZT9E8mE",
       "timestamp": 1790832624
@@ -289,7 +289,7 @@
         "assets/images/ig/dusti-zip-plaid-jacket-royal-tartan-4.jpg",
         "assets/images/ig/dusti-zip-plaid-jacket-royal-tartan-5.jpg"
       ],
-      "price": null,
+      "price": 19500,
       "availability": "available",
       "shortcode": "DazVm1uE1IV",
       "timestamp": 1784094061
@@ -306,7 +306,7 @@
         "assets/images/ig/donna-zip-plaid-jacket-ice-grey-3.jpg",
         "assets/images/ig/donna-zip-plaid-jacket-ice-grey-4.jpg"
       ],
-      "price": null,
+      "price": 43600,
       "availability": "available",
       "shortcode": "DazVO3SE9NU",
       "timestamp": 1784093864
@@ -324,7 +324,7 @@
         "assets/images/ig/depi-zip-plaid-jacket-ocean-blue-4.jpg",
         "assets/images/ig/depi-zip-plaid-jacket-ocean-blue-5.jpg"
       ],
-      "price": null,
+      "price": 9800,
       "availability": "available",
       "shortcode": "DazUjubk9l3",
       "timestamp": 1784093511
@@ -332,15 +332,15 @@
     {
       "slug": "dwqi6z6e1i0",
       "id": "dwqi6z6e1i0",
-      "title": "",
-      "name": "",
+      "title": "Wool Cargo Pants",
+      "name": "Wool Cargo Pants",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqi6z6e1i0-1.jpg",
         "assets/images/ig/dwqi6z6e1i0-2.jpg",
         "assets/images/ig/dwqi6z6e1i0-3.jpg"
       ],
-      "price": null,
+      "price": 13700,
       "availability": "available",
       "shortcode": "DWQi6z6E1i0",
       "timestamp": 1774336700
@@ -348,15 +348,15 @@
     {
       "slug": "dwqi2ate-tr",
       "id": "dwqi2ate-tr",
-      "title": "",
-      "name": "",
+      "title": "Nylon Sweatshirt",
+      "name": "Nylon Sweatshirt",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqi2ate-tr-1.jpg",
         "assets/images/ig/dwqi2ate-tr-2.jpg",
         "assets/images/ig/dwqi2ate-tr-3.jpg"
       ],
-      "price": null,
+      "price": 16600,
       "availability": "available",
       "shortcode": "DWQi2ATE-TR",
       "timestamp": 1774336661
@@ -364,15 +364,15 @@
     {
       "slug": "dwqiwuxk_4b",
       "id": "dwqiwuxk_4b",
-      "title": "",
-      "name": "",
+      "title": "Dwqiwuxk",
+      "name": "Dwqiwuxk",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqiwuxk_4b-1.jpg",
         "assets/images/ig/dwqiwuxk_4b-2.jpg",
         "assets/images/ig/dwqiwuxk_4b-3.jpg"
       ],
-      "price": null,
+      "price": 33500,
       "availability": "available",
       "shortcode": "DWQiwUXk_4B",
       "timestamp": 1774336614
@@ -380,15 +380,15 @@
     {
       "slug": "dwqinjbk3za",
       "id": "dwqinjbk3za",
-      "title": "",
-      "name": "",
+      "title": "Nylon Top",
+      "name": "Nylon Top",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqinjbk3za-1.jpg",
         "assets/images/ig/dwqinjbk3za-2.jpg",
         "assets/images/ig/dwqinjbk3za-3.jpg"
       ],
-      "price": null,
+      "price": 4400,
       "availability": "available",
       "shortcode": "DWQinJBk3za",
       "timestamp": 1774336539
@@ -396,15 +396,15 @@
     {
       "slug": "dwqiiksk0vq",
       "id": "dwqiiksk0vq",
-      "title": "",
-      "name": "",
+      "title": "Denim Bag",
+      "name": "Denim Bag",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqiiksk0vq-1.jpg",
         "assets/images/ig/dwqiiksk0vq-2.jpg",
         "assets/images/ig/dwqiiksk0vq-3.jpg"
       ],
-      "price": null,
+      "price": 3800,
       "availability": "available",
       "shortcode": "DWQiikSk0VQ",
       "timestamp": 1774336502
@@ -412,15 +412,15 @@
     {
       "slug": "dwqixuzk3t4",
       "id": "dwqixuzk3t4",
-      "title": "",
-      "name": "",
+      "title": "Signature Sweatshirt",
+      "name": "Signature Sweatshirt",
       "description": "Purchase available via the platform in our bio\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.",
       "images": [
         "assets/images/ig/dwqixuzk3t4-1.jpg",
         "assets/images/ig/dwqixuzk3t4-2.jpg",
         "assets/images/ig/dwqixuzk3t4-3.jpg"
       ],
-      "price": null,
+      "price": 12500,
       "availability": "available",
       "shortcode": "DWQiXuzk3T4",
       "timestamp": 1774336413
@@ -428,14 +428,14 @@
     {
       "slug": "dvllon4k_mv",
       "id": "dvllon4k_mv",
-      "title": "",
-      "name": "",
+      "title": "Denim Coat",
+      "name": "Denim Coat",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvllon4k_mv-1.jpg",
         "assets/images/ig/dvllon4k_mv-2.jpg"
       ],
-      "price": null,
+      "price": 44100,
       "availability": "available",
       "shortcode": "DVllon4k_Mv",
       "timestamp": 1772895284
@@ -443,14 +443,14 @@
     {
       "slug": "dvllfydkygm",
       "id": "dvllfydkygm",
-      "title": "",
-      "name": "",
+      "title": "Premium Fleece Longsleeve",
+      "name": "Premium Fleece Longsleeve",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvllfydkygm-1.jpg",
         "assets/images/ig/dvllfydkygm-2.jpg"
       ],
-      "price": null,
+      "price": 11600,
       "availability": "available",
       "shortcode": "DVllfydkygm",
       "timestamp": 1772895211
@@ -465,7 +465,7 @@
         "assets/images/ig/willow-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/willow-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 15600,
       "availability": "available",
       "shortcode": "DVlkPD4k78J",
       "timestamp": 1772894550
@@ -480,7 +480,7 @@
         "assets/images/ig/rakha-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/rakha-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 5900,
       "availability": "available",
       "shortcode": "DVlkIIcE80H",
       "timestamp": 1772894493
@@ -497,7 +497,7 @@
         "assets/images/ig/veronica-tshirt-cotton-20s-3.jpg",
         "assets/images/ig/veronica-tshirt-cotton-20s-4.jpg"
       ],
-      "price": null,
+      "price": 6500,
       "availability": "available",
       "shortcode": "DVlj_O3kyO1",
       "timestamp": 1772894420
@@ -514,7 +514,7 @@
         "assets/images/ig/zoe-tshirt-cotton-20s-3.jpg",
         "assets/images/ig/zoe-tshirt-cotton-20s-4.jpg"
       ],
-      "price": null,
+      "price": 4600,
       "availability": "available",
       "shortcode": "DVlj02pE4V5",
       "timestamp": 1772894335
@@ -529,7 +529,7 @@
         "assets/images/ig/mesha-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/mesha-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 5900,
       "availability": "available",
       "shortcode": "DVljV2Gk7Ng",
       "timestamp": 1772894081
@@ -546,7 +546,7 @@
         "assets/images/ig/wave-tshirt-cotton-20s-3.jpg",
         "assets/images/ig/wave-tshirt-cotton-20s-4.jpg"
       ],
-      "price": null,
+      "price": 8100,
       "availability": "available",
       "shortcode": "DVlhRq8k93R",
       "timestamp": 1772892999
@@ -563,7 +563,7 @@
         "assets/images/ig/hanasta-tshirt-cotton-20s-3.jpg",
         "assets/images/ig/hanasta-tshirt-cotton-20s-4.jpg"
       ],
-      "price": null,
+      "price": 13500,
       "availability": "available",
       "shortcode": "DVlg0Umk0JR",
       "timestamp": 1772892758
@@ -578,7 +578,7 @@
         "assets/images/ig/nero-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/nero-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 11300,
       "availability": "available",
       "shortcode": "DVk4Icmk-ku",
       "timestamp": 1772871427
@@ -593,7 +593,7 @@
         "assets/images/ig/klassy-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/klassy-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 15800,
       "availability": "available",
       "shortcode": "DVk3rYDE1Ll",
       "timestamp": 1772871189
@@ -608,7 +608,7 @@
         "assets/images/ig/apophis-tshirt-cotton-20s-1.jpg",
         "assets/images/ig/apophis-tshirt-cotton-20s-2.jpg"
       ],
-      "price": null,
+      "price": 15500,
       "availability": "available",
       "shortcode": "DVk3miZE7NQ",
       "timestamp": 1772871149
@@ -625,7 +625,7 @@
         "assets/images/ig/eliza-tshirt-cotton-20s-3.jpg",
         "assets/images/ig/eliza-tshirt-cotton-20s-4.jpg"
       ],
-      "price": null,
+      "price": 6800,
       "availability": "available",
       "shortcode": "DVk3jCrk922",
       "timestamp": 1772871121
@@ -633,8 +633,8 @@
     {
       "slug": "dvaasvhe7p5",
       "id": "dvaasvhe7p5",
-      "title": "",
-      "name": "",
+      "title": "Dvaasvhe7p5",
+      "name": "Dvaasvhe7p5",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvaasvhe7p5-1.jpg",
@@ -650,7 +650,7 @@
         "assets/images/ig/dvaasvhe7p5-11.jpg",
         "assets/images/ig/dvaasvhe7p5-12.jpg"
       ],
-      "price": null,
+      "price": 42200,
       "availability": "available",
       "shortcode": "DVaAsVHE7P5",
       "timestamp": 1772506817
@@ -658,13 +658,13 @@
     {
       "slug": "dvaaioak9mq",
       "id": "dvaaioak9mq",
-      "title": "",
-      "name": "",
+      "title": "Dvaaioak9mq",
+      "name": "Dvaaioak9mq",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvaaioak9mq.jpg"
       ],
-      "price": null,
+      "price": 13800,
       "availability": "available",
       "shortcode": "DVaAiOAk9mq",
       "timestamp": 1772506743
@@ -672,8 +672,8 @@
     {
       "slug": "dvaacu_e3jl",
       "id": "dvaacu_e3jl",
-      "title": "",
-      "name": "",
+      "title": "Dvaacu E3jl",
+      "name": "Dvaacu E3jl",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvaacu_e3jl-1.jpg",
@@ -685,7 +685,7 @@
         "assets/images/ig/dvaacu_e3jl-7.jpg",
         "assets/images/ig/dvaacu_e3jl-8.jpg"
       ],
-      "price": null,
+      "price": 12000,
       "availability": "available",
       "shortcode": "DVaAcU_E3JL",
       "timestamp": 1772506686
@@ -693,14 +693,14 @@
     {
       "slug": "dvop7ome0uv",
       "id": "dvop7ome0uv",
-      "title": "",
-      "name": "",
+      "title": "Dvop7ome0uv",
+      "name": "Dvop7ome0uv",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvop7ome0uv-1.jpg",
         "assets/images/ig/dvop7ome0uv-2.jpg"
       ],
-      "price": null,
+      "price": 13600,
       "availability": "available",
       "shortcode": "DVOp7oME0UV",
       "timestamp": 1772125785
@@ -708,14 +708,14 @@
     {
       "slug": "dvop2hqkw1v",
       "id": "dvop2hqkw1v",
-      "title": "",
-      "name": "",
+      "title": "Dvop2hqkw1v",
+      "name": "Dvop2hqkw1v",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvop2hqkw1v-1.jpg",
         "assets/images/ig/dvop2hqkw1v-2.jpg"
       ],
-      "price": null,
+      "price": 6900,
       "availability": "available",
       "shortcode": "DVOp2hQkw1v",
       "timestamp": 1772125743
@@ -723,14 +723,14 @@
     {
       "slug": "dvopxvskzll",
       "id": "dvopxvskzll",
-      "title": "",
-      "name": "",
+      "title": "Dvopxvskzll",
+      "name": "Dvopxvskzll",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvopxvskzll-1.jpg",
         "assets/images/ig/dvopxvskzll-2.jpg"
       ],
-      "price": null,
+      "price": 3700,
       "availability": "available",
       "shortcode": "DVOpxVskzLl",
       "timestamp": 1772125700
@@ -738,14 +738,14 @@
     {
       "slug": "dvopgqck-qp",
       "id": "dvopgqck-qp",
-      "title": "",
-      "name": "",
+      "title": "Dvopgqck",
+      "name": "Dvopgqck",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvopgqck-qp-1.jpg",
         "assets/images/ig/dvopgqck-qp-2.jpg"
       ],
-      "price": null,
+      "price": 20600,
       "availability": "available",
       "shortcode": "DVOpgqCk-qp",
       "timestamp": 1772125564
@@ -753,14 +753,14 @@
     {
       "slug": "dvoparae4tp",
       "id": "dvoparae4tp",
-      "title": "",
-      "name": "",
+      "title": "Dvoparae4tp",
+      "name": "Dvoparae4tp",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvoparae4tp-1.jpg",
         "assets/images/ig/dvoparae4tp-2.jpg"
       ],
-      "price": null,
+      "price": 24000,
       "availability": "available",
       "shortcode": "DVOpaRaE4tP",
       "timestamp": 1772125511
@@ -768,14 +768,14 @@
     {
       "slug": "dvopvf5kzdi",
       "id": "dvopvf5kzdi",
-      "title": "",
-      "name": "",
+      "title": "Dvopvf5kzdi",
+      "name": "Dvopvf5kzdi",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvopvf5kzdi-1.jpg",
         "assets/images/ig/dvopvf5kzdi-2.jpg"
       ],
-      "price": null,
+      "price": 3600,
       "availability": "available",
       "shortcode": "DVOpVf5kzdi",
       "timestamp": 1772125472
@@ -783,15 +783,15 @@
     {
       "slug": "dvofj4wkxud",
       "id": "dvofj4wkxud",
-      "title": "",
-      "name": "",
+      "title": "Dvofj4wkxud",
+      "name": "Dvofj4wkxud",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvofj4wkxud-1.jpg",
         "assets/images/ig/dvofj4wkxud-2.jpg",
         "assets/images/ig/dvofj4wkxud-3.jpg"
       ],
-      "price": null,
+      "price": 7600,
       "availability": "available",
       "shortcode": "DVOFj4WkxuD",
       "timestamp": 1772106716
@@ -799,15 +799,15 @@
     {
       "slug": "dvofbhxe9ef",
       "id": "dvofbhxe9ef",
-      "title": "",
-      "name": "",
+      "title": "Dvofbhxe9ef",
+      "name": "Dvofbhxe9ef",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvofbhxe9ef-1.jpg",
         "assets/images/ig/dvofbhxe9ef-2.jpg",
         "assets/images/ig/dvofbhxe9ef-3.jpg"
       ],
-      "price": null,
+      "price": 19800,
       "availability": "available",
       "shortcode": "DVOFbhxE9EF",
       "timestamp": 1772106647
@@ -815,14 +815,14 @@
     {
       "slug": "dvoeel2e-3u",
       "id": "dvoeel2e-3u",
-      "title": "",
-      "name": "",
+      "title": "Dvoeel2e",
+      "name": "Dvoeel2e",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvoeel2e-3u-1.jpg",
         "assets/images/ig/dvoeel2e-3u-2.jpg"
       ],
-      "price": null,
+      "price": 10700,
       "availability": "available",
       "shortcode": "DVOEEL2E-3U",
       "timestamp": 1772105932
@@ -830,14 +830,14 @@
     {
       "slug": "dvod6yvk_vm",
       "id": "dvod6yvk_vm",
-      "title": "",
-      "name": "",
+      "title": "Dvod6yvk",
+      "name": "Dvod6yvk",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvod6yvk_vm-1.jpg",
         "assets/images/ig/dvod6yvk_vm-2.jpg"
       ],
-      "price": null,
+      "price": 20100,
       "availability": "available",
       "shortcode": "DVOD6yVk_Vm",
       "timestamp": 1772105855
@@ -845,14 +845,14 @@
     {
       "slug": "dvod1hxe2z3",
       "id": "dvod1hxe2z3",
-      "title": "",
-      "name": "",
+      "title": "Dvod1hxe2z3",
+      "name": "Dvod1hxe2z3",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvod1hxe2z3-1.jpg",
         "assets/images/ig/dvod1hxe2z3-2.jpg"
       ],
-      "price": null,
+      "price": 44400,
       "availability": "available",
       "shortcode": "DVOD1HxE2Z3",
       "timestamp": 1772105808
@@ -860,14 +860,14 @@
     {
       "slug": "dvodwaqk30a",
       "id": "dvodwaqk30a",
-      "title": "",
-      "name": "",
+      "title": "Dvodwaqk30a",
+      "name": "Dvodwaqk30a",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvodwaqk30a-1.jpg",
         "assets/images/ig/dvodwaqk30a-2.jpg"
       ],
-      "price": null,
+      "price": 32600,
       "availability": "available",
       "shortcode": "DVODwaQk30A",
       "timestamp": 1772105770
@@ -875,14 +875,14 @@
     {
       "slug": "dvodndxk2e2",
       "id": "dvodndxk2e2",
-      "title": "",
-      "name": "",
+      "title": "Dvodndxk2e2",
+      "name": "Dvodndxk2e2",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvodndxk2e2-1.jpg",
         "assets/images/ig/dvodndxk2e2-2.jpg"
       ],
-      "price": null,
+      "price": 15400,
       "availability": "available",
       "shortcode": "DVODnDXk2E2",
       "timestamp": 1772105693
@@ -890,14 +890,14 @@
     {
       "slug": "dvodikge480",
       "id": "dvodikge480",
-      "title": "",
-      "name": "",
+      "title": "Dvodikge480",
+      "name": "Dvodikge480",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvodikge480-1.jpg",
         "assets/images/ig/dvodikge480-2.jpg"
       ],
-      "price": null,
+      "price": 27600,
       "availability": "available",
       "shortcode": "DVODikgE480",
       "timestamp": 1772105656
@@ -905,14 +905,14 @@
     {
       "slug": "dvodcmke5mf",
       "id": "dvodcmke5mf",
-      "title": "",
-      "name": "",
+      "title": "Dvodcmke5mf",
+      "name": "Dvodcmke5mf",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvodcmke5mf-1.jpg",
         "assets/images/ig/dvodcmke5mf-2.jpg"
       ],
-      "price": null,
+      "price": 11500,
       "availability": "available",
       "shortcode": "DVODcmKE5MF",
       "timestamp": 1772105607
@@ -920,14 +920,14 @@
     {
       "slug": "dvob7enewbv",
       "id": "dvob7enewbv",
-      "title": "",
-      "name": "",
+      "title": "Dvob7enewbv",
+      "name": "Dvob7enewbv",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvob7enewbv-1.jpg",
         "assets/images/ig/dvob7enewbv-2.jpg"
       ],
-      "price": null,
+      "price": 13500,
       "availability": "available",
       "shortcode": "DVOB7ENEwbv",
       "timestamp": 1772104808
@@ -935,14 +935,14 @@
     {
       "slug": "dvobzpkezzq",
       "id": "dvobzpkezzq",
-      "title": "",
-      "name": "",
+      "title": "Dvobzpkezzq",
+      "name": "Dvobzpkezzq",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvobzpkezzq-1.jpg",
         "assets/images/ig/dvobzpkezzq-2.jpg"
       ],
-      "price": null,
+      "price": 15600,
       "availability": "available",
       "shortcode": "DVOBzPKEzZq",
       "timestamp": 1772104744
@@ -950,14 +950,14 @@
     {
       "slug": "dvobocxe4bl",
       "id": "dvobocxe4bl",
-      "title": "",
-      "name": "",
+      "title": "Dvobocxe4bl",
+      "name": "Dvobocxe4bl",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvobocxe4bl-1.jpg",
         "assets/images/ig/dvobocxe4bl-2.jpg"
       ],
-      "price": null,
+      "price": 7200,
       "availability": "available",
       "shortcode": "DVOBoCXE4BL",
       "timestamp": 1772104653
@@ -965,15 +965,15 @@
     {
       "slug": "dvmjqn5e5dj",
       "id": "dvmjqn5e5dj",
-      "title": "",
-      "name": "",
+      "title": "Dvmjqn5e5dj",
+      "name": "Dvmjqn5e5dj",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjqn5e5dj-1.jpg",
         "assets/images/ig/dvmjqn5e5dj-2.jpg",
         "assets/images/ig/dvmjqn5e5dj-3.jpg"
       ],
-      "price": null,
+      "price": 16500,
       "availability": "available",
       "shortcode": "DVMJqN5E5DJ",
       "timestamp": 1772041756
@@ -981,15 +981,15 @@
     {
       "slug": "dvmjkzjez0k",
       "id": "dvmjkzjez0k",
-      "title": "",
-      "name": "",
+      "title": "Dvmjkzjez0k",
+      "name": "Dvmjkzjez0k",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjkzjez0k-1.jpg",
         "assets/images/ig/dvmjkzjez0k-2.jpg",
         "assets/images/ig/dvmjkzjez0k-3.jpg"
       ],
-      "price": null,
+      "price": 3600,
       "availability": "available",
       "shortcode": "DVMJkZjEz0K",
       "timestamp": 1772041708
@@ -997,14 +997,14 @@
     {
       "slug": "dvmjdrfe9ji",
       "id": "dvmjdrfe9ji",
-      "title": "",
-      "name": "",
+      "title": "Dvmjdrfe9ji",
+      "name": "Dvmjdrfe9ji",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjdrfe9ji-1.jpg",
         "assets/images/ig/dvmjdrfe9ji-2.jpg"
       ],
-      "price": null,
+      "price": 8100,
       "availability": "available",
       "shortcode": "DVMJdRFE9jI",
       "timestamp": 1772041650
@@ -1012,14 +1012,14 @@
     {
       "slug": "dvmjx0pe4dk",
       "id": "dvmjx0pe4dk",
-      "title": "",
-      "name": "",
+      "title": "Dvmjx0pe4dk",
+      "name": "Dvmjx0pe4dk",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjx0pe4dk-1.jpg",
         "assets/images/ig/dvmjx0pe4dk-2.jpg"
       ],
-      "price": null,
+      "price": 12700,
       "availability": "available",
       "shortcode": "DVMJX0PE4Dk",
       "timestamp": 1772041605
@@ -1027,14 +1027,14 @@
     {
       "slug": "dvmjsl9kyid",
       "id": "dvmjsl9kyid",
-      "title": "",
-      "name": "",
+      "title": "Dvmjsl9kyid",
+      "name": "Dvmjsl9kyid",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjsl9kyid-1.jpg",
         "assets/images/ig/dvmjsl9kyid-2.jpg"
       ],
-      "price": null,
+      "price": 3900,
       "availability": "available",
       "shortcode": "DVMJSl9kyiD",
       "timestamp": 1772041562
@@ -1042,14 +1042,14 @@
     {
       "slug": "dvmjoh-e24n",
       "id": "dvmjoh-e24n",
-      "title": "",
-      "name": "",
+      "title": "Dvmjoh E24n",
+      "name": "Dvmjoh E24n",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjoh-e24n-1.jpg",
         "assets/images/ig/dvmjoh-e24n-2.jpg"
       ],
-      "price": null,
+      "price": 9700,
       "availability": "available",
       "shortcode": "DVMJOH-E24N",
       "timestamp": 1772041526
@@ -1057,14 +1057,14 @@
     {
       "slug": "dvmjdxxkymq",
       "id": "dvmjdxxkymq",
-      "title": "",
-      "name": "",
+      "title": "Dvmjdxxkymq",
+      "name": "Dvmjdxxkymq",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmjdxxkymq-1.jpg",
         "assets/images/ig/dvmjdxxkymq-2.jpg"
       ],
-      "price": null,
+      "price": 20500,
       "availability": "available",
       "shortcode": "DVMJDxXkymQ",
       "timestamp": 1772041441
@@ -1072,14 +1072,14 @@
     {
       "slug": "dvmi989e0rg",
       "id": "dvmi989e0rg",
-      "title": "",
-      "name": "",
+      "title": "Dvmi989e0rg",
+      "name": "Dvmi989e0rg",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmi989e0rg-1.jpg",
         "assets/images/ig/dvmi989e0rg-2.jpg"
       ],
-      "price": null,
+      "price": 40900,
       "availability": "available",
       "shortcode": "DVMI989E0rG",
       "timestamp": 1772041393
@@ -1087,14 +1087,14 @@
     {
       "slug": "dvmi4_he83w",
       "id": "dvmi4_he83w",
-      "title": "",
-      "name": "",
+      "title": "Dvmi4 He83w",
+      "name": "Dvmi4 He83w",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmi4_he83w-1.jpg",
         "assets/images/ig/dvmi4_he83w-2.jpg"
       ],
-      "price": null,
+      "price": 22600,
       "availability": "available",
       "shortcode": "DVMI4_hE83w",
       "timestamp": 1772041353
@@ -1102,15 +1102,15 @@
     {
       "slug": "dvmg0abex-5",
       "id": "dvmg0abex-5",
-      "title": "",
-      "name": "",
+      "title": "Dvmg0abex",
+      "name": "Dvmg0abex",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmg0abex-5-1.jpg",
         "assets/images/ig/dvmg0abex-5-2.jpg",
         "assets/images/ig/dvmg0abex-5-3.jpg"
       ],
-      "price": null,
+      "price": 28900,
       "availability": "available",
       "shortcode": "DVMG0AbEx-5",
       "timestamp": 1772040263
@@ -1118,15 +1118,15 @@
     {
       "slug": "dvmgtmbe7ux",
       "id": "dvmgtmbe7ux",
-      "title": "",
-      "name": "",
+      "title": "Dvmgtmbe7ux",
+      "name": "Dvmgtmbe7ux",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmgtmbe7ux-1.jpg",
         "assets/images/ig/dvmgtmbe7ux-2.jpg",
         "assets/images/ig/dvmgtmbe7ux-3.jpg"
       ],
-      "price": null,
+      "price": 31500,
       "availability": "available",
       "shortcode": "DVMGtMbE7Ux",
       "timestamp": 1772040207
@@ -1134,15 +1134,15 @@
     {
       "slug": "dvmgmyxe43h",
       "id": "dvmgmyxe43h",
-      "title": "",
-      "name": "",
+      "title": "Dvmgmyxe43h",
+      "name": "Dvmgmyxe43h",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmgmyxe43h-1.jpg",
         "assets/images/ig/dvmgmyxe43h-2.jpg",
         "assets/images/ig/dvmgmyxe43h-3.jpg"
       ],
-      "price": null,
+      "price": 25600,
       "availability": "available",
       "shortcode": "DVMGmyxE43H",
       "timestamp": 1772040155
@@ -1150,15 +1150,15 @@
     {
       "slug": "dvmgvm5exxa",
       "id": "dvmgvm5exxa",
-      "title": "",
-      "name": "",
+      "title": "Dvmgvm5exxa",
+      "name": "Dvmgvm5exxa",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmgvm5exxa-1.jpg",
         "assets/images/ig/dvmgvm5exxa-2.jpg",
         "assets/images/ig/dvmgvm5exxa-3.jpg"
       ],
-      "price": null,
+      "price": 16800,
       "availability": "available",
       "shortcode": "DVMGVm5ExXA",
       "timestamp": 1772040014
@@ -1166,14 +1166,14 @@
     {
       "slug": "dvmgktnewok",
       "id": "dvmgktnewok",
-      "title": "",
-      "name": "",
+      "title": "Dvmgktnewok",
+      "name": "Dvmgktnewok",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmgktnewok-1.jpg",
         "assets/images/ig/dvmgktnewok-2.jpg"
       ],
-      "price": null,
+      "price": 8300,
       "availability": "available",
       "shortcode": "DVMGKtnEwok",
       "timestamp": 1772039925
@@ -1181,15 +1181,15 @@
     {
       "slug": "dvmgde1e5ga",
       "id": "dvmgde1e5ga",
-      "title": "",
-      "name": "",
+      "title": "Dvmgde1e5ga",
+      "name": "Dvmgde1e5ga",
       "description": "Doors open 10 AM – 12 AM.\nAll pieces ready in store.\nFind us on Maps: Nowpaps Warehouse.\nContact in bio.",
       "images": [
         "assets/images/ig/dvmgde1e5ga-1.jpg",
         "assets/images/ig/dvmgde1e5ga-2.jpg",
         "assets/images/ig/dvmgde1e5ga-3.jpg"
       ],
-      "price": null,
+      "price": 5200,
       "availability": "available",
       "shortcode": "DVMGDe1E5ga",
       "timestamp": 1772039866

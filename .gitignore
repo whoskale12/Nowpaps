@@ -8,3 +8,12 @@
 
 # raw Instagram scrape dumps
 _ig_dump/
+
+# Reference screenshots (not for production deploy)
+reference/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
