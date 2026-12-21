@@ -8,9 +8,6 @@ export const metadata: Metadata = {
   title: "NOWPAPS",
   description:
     "NOWPAPS, the skate brand storefront: the shop, the stores, the advice and the cart",
-  icons: {
-    icon: "/images/logo/3dnp-icon.gif",
-  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

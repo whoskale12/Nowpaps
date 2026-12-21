@@ -1,31 +1,43 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
+import AdviceLightbox from "./AdviceLightbox";
 
-type Article = { href: string; image: string; title: string };
+type Article = {
+  title: string;
+  date: string;
+  image: string;
+  caption: string;
+  igUrl?: string;
+};
 
 export default function AdviceGrid({ articles }: { articles: Article[] }) {
-  const [shown, setShown] = useState(25);
-  const [view, setView] = useState<"grid" | "list">("grid");
-  const visible = articles.slice(0, shown);
+  const [selected, setSelected] = useState<Article | null>(null);
+
   return (
     <>
-      <section className="advice-grid" data-view={view}>
-        {visible.map((article) => (
-          <a key={article.href} className="advice-card" href={article.href} target="_blank" rel="noreferrer">
-            <span className="advice-card__media"><Image src={article.image} alt={article.title} fill sizes="(max-width: 767px) 100vw, 33vw" /></span>
+      {/* CSS Masonry layout: columns auto-distribute items to fill vertical space */}
+      <section className="pt-24 px-2.5 columns-1 sm:columns-2 lg:columns-3 gap-2.5">
+        {articles.map((article) => (
+          <button
+            key={article.title}
+            className="advice-card break-inside-avoid mb-2.5"
+            onClick={() => setSelected(article)}
+            type="button"
+            aria-label={`View ${article.title}`}
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              className="advice-card__img w-full h-auto block"
+              src={article.image}
+              alt={article.title}
+            />
             <h2 className="advice-card__name capsize">{article.title}</h2>
-          </a>
+          </button>
         ))}
       </section>
-      {shown < articles.length && <button className="load-more capsize" type="button" onClick={() => setShown((count) => Math.min(count + 17, articles.length))}>Load More</button>}
-      <div className="view-toggle">
-        <div className="view-toggle__inner">
-          <button type="button" data-view="grid" aria-pressed={view === "grid"} onClick={() => setView("grid")}>Grid</button>
-          <button type="button" data-view="list" aria-pressed={view === "list"} onClick={() => setView("list")}>List</button>
-        </div>
-      </div>
+
+      <AdviceLightbox article={selected} onClose={() => setSelected(null)} />
     </>
   );
 }

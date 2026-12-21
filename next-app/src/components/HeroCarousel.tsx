@@ -1,15 +1,20 @@
 "use client";
 
-import Image from "next/image";
 import { useCallback, useEffect, useState } from "react";
+import adviceData from "../../data/advice.json";
 
-const slides = [
-  { title: "BEIJING SHOP", label: "VIEW SHOP", href: "https://www.instagram.com/nowpaps.store/", desktop: "/images/hero/hero-nowpaps-beijing-desktop.jpg", mobile: "/images/hero/hero-nowpaps-beijing-mobile.jpg", bg: "#FEEE5A", text: "#000000", overlay: "0 0 0" },
-  { title: "HOLIDAY 2026 RANGE", label: "VIEW RANGE", href: "https://www.instagram.com/nowpaps.studios/", desktop: "/images/hero/hero-nowpaps-range-desktop.jpg", mobile: "/images/hero/hero-nowpaps-range-mobile.jpg", bg: "#854D3E", text: "#FFFFFF", overlay: "228 228 228", fit: "contain", stage: "#EBE5DF" },
-  { title: "HOLIDAY 2026 LOOKBOOK", label: "VIEW LOOKBOOK", href: "https://www.instagram.com/nowpaps.studios/", desktop: "/images/hero/hero-nowpaps-lookbook-desktop.jpg", mobile: "/images/hero/hero-nowpaps-lookbook-mobile.jpg", bg: "#854D3E", text: "#FFFFFF", overlay: "228 228 228", fit: "contain", stage: "#EBE5DF" },
-  { title: "NOWPAPS BAPE", label: "VIEW", href: "https://www.instagram.com/nowpaps.studios/", desktop: "/images/hero/hero-nowpaps-bape-desktop.jpg", mobile: "/images/hero/hero-nowpaps-bape-mobile.jpg", bg: "#FFFF66", text: "#000000", overlay: "0 0 0" },
-  { title: "LONDON SHOP", label: "VIEW SHOP", href: "https://www.instagram.com/nowpaps.store/", desktop: "/images/hero/hero-nowpaps-london-desktop.jpg", mobile: "/images/hero/hero-nowpaps-london-mobile.jpg", bg: "#1517F9", text: "#FFFFFF", overlay: "228 228 228" },
-];
+// Ambil 6 item pertama dari advice.json untuk homepage carousel
+const slides = adviceData.slice(0, 6).map((item) => ({
+  title: item.title,
+  label: "VIEW",
+  href: item.igUrl || "/advice",
+  desktop: item.image,
+  mobile: item.image,
+  bg: "#FEEE5A",
+  text: "#000000",
+  overlay: "0 0 0",
+  stage: undefined,
+}));
 
 const OFFSETS = [-84.5564, -73.0222, -56.9251, -35.5045, -8, 19.5045, 40.9251, 57.0222, 68.5564];
 const OPACITIES = [0, 0.037037, 0.171468, 0.470508, 1, 0.470508, 0.171468, 0.037037, 0];
@@ -25,6 +30,7 @@ export default function HeroCarousel() {
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
     const update = () => setReducedMotion(media.matches);
+    update();
     media.addEventListener("change", update);
     return () => media.removeEventListener("change", update);
   }, []);
@@ -64,7 +70,7 @@ export default function HeroCarousel() {
           >
             <picture>
               <source media="(max-width: 767px)" srcSet={item.mobile} />
-              <Image src={item.desktop} alt={item.title} fill priority={index === 0} sizes="100vw" />
+              <img src={item.desktop} alt={item.title} className="hero__img" />
             </picture>
           </div>
         ))}
@@ -75,7 +81,14 @@ export default function HeroCarousel() {
               const story = slides[(active + index - 4 + slides.length * 2) % slides.length];
               return (
                 <li className="ticker__item" key={index} style={{ opacity: OPACITIES[index], transform: `translateY(${offset}px)`, pointerEvents: OPACITIES[index] === 0 ? "none" : "auto" }}>
-                  <a className="capsize" href={story.href} tabIndex={OPACITIES[index] === 0 ? -1 : 0}>{story.title}</a>
+                  <button 
+                    className="capsize ticker__button" 
+                    onClick={() => show((active + index - 4 + slides.length * 2) % slides.length)}
+                    tabIndex={OPACITIES[index] === 0 ? -1 : 0}
+                    type="button"
+                  >
+                    {story.title}
+                  </button>
                 </li>
               );
             })}
